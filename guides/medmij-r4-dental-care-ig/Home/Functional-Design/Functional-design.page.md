@@ -97,16 +97,16 @@ De onderstaande tabel geeft een overzicht van alle granulaire gegevensdiensten d
 
 | Id | Gegevensdienstnaam zonder versie | Versie |
 | --- | --- | --- | --- |
-| 900000107 | [Verzamelen MedMij Core - ASA-score](https://simplifier.net/guide/medmij-r4-core-ig/Home/Granular-Data-Service-Index/MedMij-Core-ASAScore?version=1.3.0) | 1.0.0-rc.3 |
-| 900000111 | [Verzamelen MedMij Core - Contact (zib2020/R4)](https://simplifier.net/guide/medmij-r4-core-ig/Home/Granular-Data-Service-Index/MedMij-Core-Encounter?version=1.3.0) | 1.0.0-rc.3 |
-| 900000101 | [Verzamelen MedMij Core - Patient (zib2020/R4)](https://simplifier.net/guide/medmij-r4-core-ig/Home/Granular-Data-Service-Index/MedMij-Core-Patient?version=1.3.0) | 1.0.0-rc.3 |
-| 900000110 | [Verzamelen MedMij Core - Betaler (zib2020/R4)](https://simplifier.net/guide/medmij-r4-core-ig/Home/Granular-Data-Service-Index/MedMij-Core-Payer?version=1.3.0) | 1.0.0-rc.3 |
-| 900000103 | [Verzamelen MedMij Core - Behandeldoel (zib2020/R4)](https://simplifier.net/guide/medmij-r4-core-ig/Home/Granular-Data-Service-Index/MedMij-Core-TreatmentObjective?version=1.3.0) | 1.0.0-rc.3 |
-| 900000105 | {{pagelink: CariesRisk, text: Verzamelen Mondzorg - Cariësrisico}} | 1.0.0-rc.2 |
-| 900000109 | {{pagelink: DentalFitness, text: Verzamelen Mondzorg - Dental fitness}} | 1.0.0-rc.2 |
-| 900000104 | {{pagelink: OralHygiene, text: Verzamelen Mondzorg - Mondhygiëne}} | 1.0.0-rc.2
-| 900000106 | {{pagelink: ParafunctionalActivity, text: Verzamelen Mondzorg - Parafunctionele activiteit}} | 1.0.0-rc.2 |
-| 900000108 | {{pagelink: PeriodicPeriodontalScreeningScore, text: Verzamelen Mondzorg - Periodieke Parodontale Screening-score}} | 1.0.0-rc.2 |
-| 900000102 | {{pagelink: Procedure, text: Verzamelen Mondzorg - Verrichting}} | 1.0.0-rc.2 |
+| 83 | [Verzamelen MedMij Core - ASA-score](https://simplifier.net/guide/medmij-r4-core-ig/Home/Granular-Data-Service-Index/MedMij-Core-ASAScore?version=1.3.0) | 1.0.0 |
+| 84 | [Verzamelen MedMij Core - Contact (zib2020/R4)](https://simplifier.net/guide/medmij-r4-core-ig/Home/Granular-Data-Service-Index/MedMij-Core-Encounter?version=1.3.0) | 1.0.0 |
+| 85 | [Verzamelen MedMij Core - Patient (zib2020/R4)](https://simplifier.net/guide/medmij-r4-core-ig/Home/Granular-Data-Service-Index/MedMij-Core-Patient?version=1.3.0) | 1.0.0 |
+| 86 | [Verzamelen MedMij Core - Betaler (zib2020/R4)](https://simplifier.net/guide/medmij-r4-core-ig/Home/Granular-Data-Service-Index/MedMij-Core-Payer?version=1.3.0) | 1.0.0 |
+| 87 | [Verzamelen MedMij Core - Behandeldoel (zib2020/R4)](https://simplifier.net/guide/medmij-r4-core-ig/Home/Granular-Data-Service-Index/MedMij-Core-TreatmentObjective?version=1.3.0) | 1.0.0 |
+| 88 | {{pagelink: CariesRisk, text: Verzamelen Mondzorg - Cariësrisico}} | 1.0.0 |
+| 89 | {{pagelink: DentalFitness, text: Verzamelen Mondzorg - Dental fitness}} | 1.0.0 |
+| 90 | {{pagelink: OralHygiene, text: Verzamelen Mondzorg - Mondhygiëne}} | 1.0.0
+| 91 | {{pagelink: ParafunctionalActivity, text: Verzamelen Mondzorg - Parafunctionele activiteit}} | 1.0.0 |
+| 92 | {{pagelink: PeriodicPeriodontalScreeningScore, text: Verzamelen Mondzorg - Periodieke Parodontale Screening-score}} | 1.0.0 |
+| 93 | {{pagelink: Procedure, text: Verzamelen Mondzorg - Verrichting}} | 1.0.0 |
 
 **Tabel 2: Granulaire gegevensdiensten relevant voor Mondzorg**
