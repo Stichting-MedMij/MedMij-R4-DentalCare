@@ -7,18 +7,18 @@ topic: DentalFitness
 ## Overview
 | | |
 | --- | --- |
-| **Id** | 900000109 |
+| **Id** | 89 |
 | **Data service name without version (English)** | Retrieve Dental Care - Dental fitness |
 | **Data service name without version (Dutch)** | Verzamelen Mondzorg - Dental fitness |
-| **Data service version** | 1.0.0-rc.2 |
-| **System role(s)** | MZ-DFR-rc.2 (PHR) <br/> MZ-DFB-rc.2 (XIS) |
+| **Data service version** | 1.0.0 |
+| **System role(s)** | MZ-DFR-1.0.0 (PHR) <br/> MZ-DFB-1.0.0 (XIS) |
 | **Used in Implementation Guide(s)** | [Dental Care](https://simplifier.net/medmij-r4-dental-care/) |
 
 ## Functional model
 | | |
 | --- | --- |
 | **CIM** | DentalFitness (based on the [AMedP-4.4 standard](https://www.coemed.org/files/stanags/03_AMEDP/AMedP-4.4_EDB_V1_E.pdf) authored by NATO) |
-| **Functional version** | 1.0.0-rc.2 |
+| **Functional version** | 1.0.0 |
 
 The Logical Model is included below.
 
@@ -28,7 +28,7 @@ The Logical Model is included below.
 | | |
 | --- | --- |
 | **FHIR profile(s)** | {{pagelink: FHIRProfilesIndex, text: <text>http://medmij.nl/fhir/StructureDefinition/mz-DentalFitness</text>, anchor: MzDentalFitness}} |
-| **FHIR package** | [medmij.fhir.nl.r4.dentalcare](https://simplifier.net/packages/medmij.fhir.nl.r4.dentalcare) version 1.0.0-rc.2 or compatible |
+| **FHIR package** | [medmij.fhir.nl.r4.dentalcare](https://simplifier.net/packages/medmij.fhir.nl.r4.dentalcare) version 1.0.0 or compatible |
 | **FHIR version** | R4 |
 | **Search request** | `GET [base]/Observation?code=http://snomed.info/sct|440271000146100` |
 | **Must Support** | <ul> <li> `.identifier` <li> `.subject` <li> `.effectiveDateTime` <li> `.performer` <li> `.valueCodeableConcept` <li> `.meta.tag` (only the [care type](https://simplifier.net/guide/medmij-r4-core-ig/Home/Granular-exchange?version=1.3.0#CareType)) |

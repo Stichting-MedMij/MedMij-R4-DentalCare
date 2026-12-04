@@ -39,17 +39,17 @@ The table below gives an overview of all granular data services that are applica
 
 | Id | Data service name without version (English) | Data service name without version (Dutch) | Data service version |
 | --- | --- | --- | --- |
-| 900000107 | [Retrieve MedMij Core - ASA score](https://simplifier.net/guide/medmij-r4-core-ig/Home/Granular-Data-Service-Index/MedMij-Core-ASAScore?version=1.3.0) | Verzamelen MedMij Core - ASA-score | 1.0.0-rc.3 |
-| 900000111 | [Retrieve MedMij Core - Encounter (zib2020/R4)](https://simplifier.net/guide/medmij-r4-core-ig/Home/Granular-Data-Service-Index/MedMij-Core-Encounter?version=1.3.0) | Verzamelen MedMij Core - Contact (zib2020/R4) | 1.0.0-rc.3 |
-| 900000101 | [Retrieve MedMij Core - Patient (zib2020/R4)](https://simplifier.net/guide/medmij-r4-core-ig/Home/Granular-Data-Service-Index/MedMij-Core-Patient?version=1.3.0) | Verzamelen MedMij Core - Patient (zib2020/R4) | 1.0.0-rc.3 |
-| 900000110 | [Retrieve MedMij Core - Payer (zib2020/R4)](https://simplifier.net/guide/medmij-r4-core-ig/Home/Granular-Data-Service-Index/MedMij-Core-Payer?version=1.3.0) | Verzamelen MedMij Core - Betaler (zib2020/R4) | 1.0.0-rc.3 |
-| 900000103 | [Retrieve MedMij Core - Treatment objective (zib2020/R4)](https://simplifier.net/guide/medmij-r4-core-ig/Home/Granular-Data-Service-Index/MedMij-Core-TreatmentObjective?version=1.3.0) | Verzamelen MedMij Core - Behandeldoel (zib2020/R4) | 1.0.0-rc.3 |
-| 900000105 | {{pagelink: CariesRisk, text: Retrieve Dental Care - Caries risk}} | Verzamelen Mondzorg - Cariësrisico | 1.0.0-rc.2 |
-| 900000109 | {{pagelink: DentalFitness, text: Retrieve Dental Care - Dental fitness}} | Verzamelen Mondzorg - Dental fitness | 1.0.0-rc.2 |
-| 900000104 | {{pagelink: OralHygiene, text: Retrieve Dental Care - Oral hygiene}} | Verzamelen Mondzorg - Mondhygiëne | 1.0.0-rc.2 |
-| 900000106 | {{pagelink: ParafunctionalActivity, text: Retrieve Dental Care - Parafunctional activity}} | Verzamelen Mondzorg - Parafunctionele activiteit | 1.0.0-rc.2 |
-| 900000108 | {{pagelink: PeriodicPeriodontalScreeningScore, text: Retrieve Dental Care - Periodic Periodontal Screening score}} | Verzamelen Mondzorg - Periodieke Parodontale Screening-score | 1.0.0-rc.2 |
-| 900000102 | {{pagelink: Procedure, text: Retrieve Dental Care - Procedure}} | Verzamelen Mondzorg - Verrichting | 1.0.0-rc.2 |
+| 83 | [Retrieve MedMij Core - ASA score](https://simplifier.net/guide/medmij-r4-core-ig/Home/Granular-Data-Service-Index/MedMij-Core-ASAScore?version=1.3.0) | Verzamelen MedMij Core - ASA-score | 1.0.0 |
+| 84 | [Retrieve MedMij Core - Encounter (zib2020/R4)](https://simplifier.net/guide/medmij-r4-core-ig/Home/Granular-Data-Service-Index/MedMij-Core-Encounter?version=1.3.0) | Verzamelen MedMij Core - Contact (zib2020/R4) | 1.0.0 |
+| 85 | [Retrieve MedMij Core - Patient (zib2020/R4)](https://simplifier.net/guide/medmij-r4-core-ig/Home/Granular-Data-Service-Index/MedMij-Core-Patient?version=1.3.0) | Verzamelen MedMij Core - Patient (zib2020/R4) | 1.0.0 |
+| 86 | [Retrieve MedMij Core - Payer (zib2020/R4)](https://simplifier.net/guide/medmij-r4-core-ig/Home/Granular-Data-Service-Index/MedMij-Core-Payer?version=1.3.0) | Verzamelen MedMij Core - Betaler (zib2020/R4) | 1.0.0 |
+| 87 | [Retrieve MedMij Core - Treatment objective (zib2020/R4)](https://simplifier.net/guide/medmij-r4-core-ig/Home/Granular-Data-Service-Index/MedMij-Core-TreatmentObjective?version=1.3.0) | Verzamelen MedMij Core - Behandeldoel (zib2020/R4) | 1.0.0 |
+| 88 | {{pagelink: CariesRisk, text: Retrieve Dental Care - Caries risk}} | Verzamelen Mondzorg - Cariësrisico | 1.0.0 |
+| 89 | {{pagelink: DentalFitness, text: Retrieve Dental Care - Dental fitness}} | Verzamelen Mondzorg - Dental fitness | 1.0.0 |
+| 90 | {{pagelink: OralHygiene, text: Retrieve Dental Care - Oral hygiene}} | Verzamelen Mondzorg - Mondhygiëne | 1.0.0 |
+| 91 | {{pagelink: ParafunctionalActivity, text: Retrieve Dental Care - Parafunctional activity}} | Verzamelen Mondzorg - Parafunctionele activiteit | 1.0.0 |
+| 92 | {{pagelink: PeriodicPeriodontalScreeningScore, text: Retrieve Dental Care - Periodic Periodontal Screening score}} | Verzamelen Mondzorg - Periodieke Parodontale Screening-score | 1.0.0 |
+| 93 | {{pagelink: Procedure, text: Retrieve Dental Care - Procedure}} | Verzamelen Mondzorg - Verrichting | 1.0.0 |
 
 **Table 2: Granular data services applicable for Dental Care**
 
