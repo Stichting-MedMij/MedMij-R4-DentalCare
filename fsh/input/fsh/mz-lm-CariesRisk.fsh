@@ -30,10 +30,10 @@ Description: "Caries risk."
 * Comment 0..* string "Comment" "Comment on the caries risk, including comments on for example the circumstances and/or disruptive factors that may influence the result."
   * ^alias = "Toelichting"
 
-Mapping: MzLmCariesRiskMedMij-100-rc2
+Mapping: MzLmCariesRiskMedMij-100
 Source: MzLmCariesRisk
-Id: mz-dataset-100-rc2-20261008
-Title: "Dataset Mondzorg MedMij 1.0.0-rc.2 20261008"
+Id: mz-dataset-100-2026xxyy
+Title: "Dataset Mondzorg MedMij 1.0.0 2026xxyy"
 * . -> "mz-dataelement-1" "CariesRisk"
 * CariesRiskValue -> "mz-dataelement-3" "CariesRiskValue"
 * Performer -> "mz-dataelement-4" "Performer"

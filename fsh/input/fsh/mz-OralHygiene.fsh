@@ -73,10 +73,10 @@ Title: "Dataset MedMij R4 Core 1.3.0 20261005"
 * effectiveDateTime -> "medmij-core-dataelement-119" "EffectiveDateTime"
 * performer -> "medmij-core-dataelement-117" "HealthcareProvider (implicit, actual mapping is on PractitionerRole.organization)"
 
-Mapping: MzOralHygieneMedMij-100-rc2
+Mapping: MzOralHygieneMedMij-100
 Source: MzOralHygiene
-Id: mz-dataset-100-rc2-20261008
-Title: "Dataset Mondzorg MedMij 1.0.0-rc.2 20261008"
+Id: mz-dataset-100-2026xxyy
+Title: "Dataset Mondzorg MedMij 1.0.0 2026xxyy"
 * -> "mz-dataelement-11" "OralHygiene"
 * performer -> "mz-dataelement-14" "Performer"
 * valueCodeableConcept -> "mz-dataelement-13" "OralHygieneValue"

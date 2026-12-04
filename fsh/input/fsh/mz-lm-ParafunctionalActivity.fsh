@@ -29,10 +29,10 @@ Description: "Parafunctional activity."
 * Comment 0..* string "Comment" "Comment on the parafunctional activity, including comments on for example the circumstances and/or disruptive factors that may influence the result."
   * ^alias = "Toelichting"
 
-Mapping: MzLmParafunctionalActivityMedMij-100-rc2
+Mapping: MzLmParafunctionalActivityMedMij-100
 Source: MzLmParafunctionalActivity
-Id: mz-dataset-100-rc2-20261008
-Title: "Dataset Mondzorg MedMij 1.0.0-rc.2 20261008"
+Id: mz-dataset-100-2026xxyy
+Title: "Dataset Mondzorg MedMij 1.0.0 2026xxyy"
 * . -> "mz-dataelement-16" "ParafunctionalActivity"
 * ParafunctionalActivityValue -> "mz-dataelement-18" "ParafunctionalActivityValue"
 * Performer -> "mz-dataelement-19" "Performer"

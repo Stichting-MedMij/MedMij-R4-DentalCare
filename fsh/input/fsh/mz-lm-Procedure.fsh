@@ -91,10 +91,10 @@ Title: "zib Procedure-v5.2(2020EN)"
 * Location -> "NL-CM:14.1.5" "Location"
 * Performer -> "NL-CM:14.1.6" "Performer"
 
-Mapping: MzLmProcedureMedMij-100-rc2
+Mapping: MzLmProcedureMedMij-100
 Source: MzLmProcedure
-Id: mz-dataset-100-rc2-20261008
-Title: "Dataset Mondzorg MedMij 1.0.0-rc.2 20261008"
+Id: mz-dataset-100-2026xxyy
+Title: "Dataset Mondzorg MedMij 1.0.0 2026xxyy"
 * . -> "mz-dataelement-26" "Procedure"
 * ProcedureType -> "mz-dataelement-29" "ProcedureType"
 * ProcedureMethod -> "mz-dataelement-30" "ProcedureMethod"

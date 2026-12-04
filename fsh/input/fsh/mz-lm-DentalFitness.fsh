@@ -30,10 +30,10 @@ Description: "Dental fitness according to the NATO classification system."
 * Comment 0..* string "Comment" "Comment on the dental fitness, including comments on for example the circumstances and/or disruptive factors that may influence the result."
   * ^alias = "Toelichting"
 
-Mapping: MzLmDentalFitnessMedMij-100-rc2
+Mapping: MzLmDentalFitnessMedMij-100
 Source: MzLmDentalFitness
-Id: mz-dataset-100-rc2-20261008
-Title: "Dataset Mondzorg MedMij 1.0.0-rc.2 20261008"
+Id: mz-dataset-100-2026xxyy
+Title: "Dataset Mondzorg MedMij 1.0.0 2026xxyy"
 * . -> "mz-dataelement-6" "DentalFitness"
 * DentalFitnessValue -> "mz-dataelement-8" "DentalFitnessValue"
 * Performer -> "mz-dataelement-9" "Performer"

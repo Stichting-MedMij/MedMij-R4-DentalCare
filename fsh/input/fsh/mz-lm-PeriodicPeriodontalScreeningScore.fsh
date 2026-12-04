@@ -30,10 +30,10 @@ Description: "Periodontal screening for dental plaque-related diseases (Periodic
 * Comment 0..* string "Comment" "Comment on the PPS, including comments on for example the circumstances and/or disruptive factors that may influence the result."
   * ^alias = "Toelichting"
 
-Mapping: MzLmPeriodicPeriodontalScreeningScoreMedMij-100-rc2
+Mapping: MzLmPeriodicPeriodontalScreeningScoreMedMij-100
 Source: MzLmPeriodicPeriodontalScreeningScore
-Id: mz-dataset-100-rc2-20261008
-Title: "Dataset Mondzorg MedMij 1.0.0-rc.2 20261008"
+Id: mz-dataset-100-2026xxyy
+Title: "Dataset Mondzorg MedMij 1.0.0 2026xxyy"
 * . -> "mz-dataelement-21" "PeriodicPeriodontalScreeningScore"
 * PeriodicPeriodontalScreeningScoreValue -> "mz-dataelement-23" "PeriodicPeriodontalScreeningScoreValue"
 * Performer -> "mz-dataelement-24" "Performer"
