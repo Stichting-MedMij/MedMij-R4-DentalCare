@@ -7,18 +7,18 @@ topic: OralHygiene
 ## Overview
 | | |
 | --- | --- |
-| **Id** | 900000104 |
+| **Id** | 90 |
 | **Data service name without version (English)** | Retrieve Dental Care - Oral hygiene |
 | **Data service name without version (Dutch)** | Verzamelen Mondzorg - Mondhygiëne |
-| **Data service version** | 1.0.0-rc.2 |
-| **System role(s)** | MZ-OHR-rc.2 (PHR) <br/> MZ-OHB-rc.2 (XIS) |
+| **Data service version** | 1.0.0 |
+| **System role(s)** | MZ-OHR-1.0.0 (PHR) <br/> MZ-OHB-1.0.0 (XIS) |
 | **Used in Implementation Guide(s)** | [Dental Care](https://simplifier.net/medmij-r4-dental-care/) |
 
 ## Functional model
 | | |
 | --- | --- |
 | **CIM** | OralHygiene |
-| **Functional version** | 1.0.0-rc.2 |
+| **Functional version** | 1.0.0 |
 
 The Logical Model is included below.
 
@@ -28,7 +28,7 @@ The Logical Model is included below.
 | | |
 | --- | --- |
 | **FHIR profile(s)** | {{pagelink: FHIRProfilesIndex, text: <text>http://medmij.nl/fhir/StructureDefinition/mz-OralHygiene</text>, anchor: MzOralHygiene}} |
-| **FHIR package** | [medmij.fhir.nl.r4.dentalcare](https://simplifier.net/packages/medmij.fhir.nl.r4.dentalcare) version 1.0.0-rc.2 or compatible |
+| **FHIR package** | [medmij.fhir.nl.r4.dentalcare](https://simplifier.net/packages/medmij.fhir.nl.r4.dentalcare) version 1.0.0 or compatible |
 | **FHIR version** | R4 |
 | **Search request** | `GET [base]/Observation?code=http://snomed.info/sct|364126007` |
 | **Must Support** | <ul> <li> `.identifier` <li> `.subject` <li> `.effectiveDateTime` <li> `.performer` <li> `.valueCodeableConcept` <li> `.meta.tag` (only the [care type](https://simplifier.net/guide/medmij-r4-core-ig/Home/Granular-exchange?version=1.3.0#CareType)) |

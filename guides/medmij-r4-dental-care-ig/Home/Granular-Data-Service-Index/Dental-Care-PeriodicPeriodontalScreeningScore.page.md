@@ -7,18 +7,18 @@ topic: PeriodicPeriodontalScreeningScore
 ## Overview
 | | |
 | --- | --- |
-| **Id** | 900000108 |
+| **Id** | 92 |
 | **Data service name without version (English)** | Retrieve Dental Care - Periodic Periodontal Screening score |
 | **Data service name without version (Dutch)** | Verzamelen Mondzorg - Periodieke Parodontale Screening-score |
-| **Data service version** | 1.0.0-rc.2 |
-| **System role(s)** | MZ-PSR-rc.2 (PHR) <br/> MZ-PSB-rc.2 (XIS) |
+| **Data service version** | 1.0.0 |
+| **System role(s)** | MZ-PSR-1.0.0 (PHR) <br/> MZ-PSB-1.0.0 (XIS) |
 | **Used in Implementation Guide(s)** | [Dental Care](https://simplifier.net/medmij-r4-dental-care/) |
 
 ## Functional model
 | | |
 | --- | --- |
 | **CIM** | PeriodicPeriodontalScreeningScore (based on the [Richtlijn Parodontale Screening, Diagnostiek en Behandeling in de Algemene praktijk](https://www.nvvp.org/voor-professionals/richtlijnen) authored by the NVvP) |
-| **Functional version** | 1.0.0-rc.2 |
+| **Functional version** | 1.0.0 |
 
 The Logical Model is included below.
 
@@ -28,7 +28,7 @@ The Logical Model is included below.
 | | |
 | --- | --- |
 | **FHIR profile(s)** | {{pagelink: FHIRProfilesIndex, text: <text>http://medmij.nl/fhir/StructureDefinition/mz-PeriodicPeriodontalScreeningScore</text>, anchor: MzPeriodicPeriodontalScreeningScore}} |
-| **FHIR package** | [medmij.fhir.nl.r4.dentalcare](https://simplifier.net/packages/medmij.fhir.nl.r4.dentalcare) version 1.0.0-rc.2 or compatible |
+| **FHIR package** | [medmij.fhir.nl.r4.dentalcare](https://simplifier.net/packages/medmij.fhir.nl.r4.dentalcare) version 1.0.0 or compatible |
 | **FHIR version** | R4 |
 | **Search request** | `GET [base]/Observation?code=http://snomed.info/sct|540501000146103` |
 | **Must Support** | <ul> <li> `.identifier` <li> `.subject` <li> `.effectiveDateTime` <li> `.performer` <li> `.valueCodeableConcept` <li> `.meta.tag` (only the [care type](https://simplifier.net/guide/medmij-r4-core-ig/Home/Granular-exchange?version=1.3.0#CareType)) |

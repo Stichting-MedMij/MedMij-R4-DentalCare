@@ -1,5 +1,13 @@
 # {{page-title}}
 
+## 1.0.0
+
+| Component                   | Description  | Ticket    |
+| --------------------------- | ------------ | --------- |
+| Functional design           | The cross-domain data services ASA score, Encounter, Patient, Payer and Treatment objective have been updated to version 1.0.0. | [MC-25](https://medmij.atlassian.net/browse/MC-25), [DOSINZAGE1-1125](https://medmij.atlassian.net/browse/DOSINZAGE1-1125) |
+| Technical design            | The cross-domain data services ASA score, Encounter, Patient, Payer and Treatment objective have been updated to version 1.0.0. | [MC-25](https://medmij.atlassian.net/browse/MC-25), [DOSINZAGE1-1125](https://medmij.atlassian.net/browse/DOSINZAGE1-1125) |
+| Granular data service index | The following granular data services have been updated: <br/> <ul> <li> Retrieve Dental Care - Caries risk, version 1.0.0 <ul> <li> The data service id has been updated to 88. </ul> <li> Retrieve Dental Care - Dental fitness, version 1.0.0 <ul> <li> The data service id has been updated to 89. </ul> <li> Retrieve Dental Care - Oral hygiene, version 1.0.0 <ul> <li> The data service id has been updated to 90. </ul> <li> Retrieve Dental Care - Parafunctional activity, version 1.0.0 <ul> <li> The data service id has been updated to 91. </ul> <li> Retrieve Dental Care - Periodic Periodontal Screening score, version 1.0.0 <ul> <li> The data service id has been updated to 92. </ul> <li> Retrieve Dental Care - Procedure, version 1.0.0 <ul> <li> The data service id has been updated to 93. </ul> | [DOSINZAGE1-1125](https://medmij.atlassian.net/browse/DOSINZAGE1-1125) |
+
 ## 1.0.0-rc.2
 
 | Component                   | Description  | Ticket    |
