@@ -213,8 +213,8 @@ Usage: #example
   * individual = Reference(DentalCare-PractitionerRole-De-Ruiter) "D. de Ruiter, Tandarts"
     * type = "PractitionerRole"
 * period
-  * start = "2023-07-22T09:00:00+01:00"
-  * end = "2023-07-22T09:30:00+01:00"
+  * start = "2023-07-22T09:00:00+02:00"
+  * end = "2023-07-22T09:30:00+02:00"
 * reasonReference[problem] = Reference(DentalCare-Problem-Jansen) "Cariës rechterkies"
   * type = "Condition"
   * extension[commentContactReason]
