@@ -24,6 +24,10 @@
           }
         ]
       }
+    },
+    {
+      "system": "https://mondzorgcentrum-lindenhof.nl/fhir/NamingSystem/resource-business-identifier",
+      "value": "e082d361-85b0-43c3-b53a-50b878e3effe"
     }
   ],
   "name": [
