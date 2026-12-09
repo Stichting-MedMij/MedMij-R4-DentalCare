@@ -398,6 +398,9 @@ Usage: #example
   * value
     * extension[http://hl7.org/fhir/StructureDefinition/data-absent-reason]
       * valueCode = #masked // gemaskeerd BSN
+* identifier [1]
+  * system = "https://orthodontiepraktijk-dijkstra.nl/fhir/NamingSystem/resource-business-identifier"
+  * value = "1513e0a8-4c9e-4016-a319-016c477b0ca5"
 * name[nameInformation]
   * use = #official
   * text = "Berend van de Stok"
