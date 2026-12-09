@@ -139,7 +139,7 @@
         "id": "mz-lm-Procedure.ProcedureType",
         "path": "mz-lm-Procedure.ProcedureType",
         "short": "Procedure type",
-        "definition": "The name of the procedure based on the [Prestatiecodelijst Mondzorg (010)](https://tog.vektis.nl/Webinfo.aspx?ID=Prestatiecodelijsten) authored by Vektis.",
+        "definition": "The name of the procedure based on the [Prestatiecodelijst Mondzorg (010)](https://www.vektis.nl/tog/prestatiecodelijsten) authored by Vektis.",
         "alias": [
           "VerrichtingType"
         ],
