@@ -24,7 +24,7 @@
   },
   "text": {
     "status": "generated",
-    "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">Verrichting: Gebitsreiniging<br/>Patiënt: Anita Jansen-van Dijk<br/>Status: Voltooid<br/>Uitgevoerd door: S. Vermeer, Mondhygiënist<br/>Locatie: Praktijklocatie Lindenhof</div>"
+    "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">Verrichting: Gebitsreiniging, per vijf minuten<br/>Patiënt: Anita Jansen-van Dijk<br/>Status: Voltooid<br/>Uitgevoerd door: S. Vermeer, Mondhygiënist<br/>Locatie: Praktijklocatie Lindenhof</div>"
   },
   "identifier": [
     {
@@ -36,9 +36,9 @@
   "code": {
     "coding": [
       {
-        "code": "M01",
+        "code": "M03",
         "system": "urn:oid:2.16.840.1.113883.2.4.3.30.4.10",
-        "display": "Gebitsreiniging"
+        "display": "Gebitsreiniging, per vijf minuten"
       }
     ]
   },

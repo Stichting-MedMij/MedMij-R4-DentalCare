@@ -613,7 +613,7 @@
 | Location | Praktijklocatie Lindenhof |
 | Performer | D. de Ruiter, Tandarts |
 
-### Procedure - Gebitsreiniging
+### Procedure - Gebitsreiniging, per vijf minuten
 
 | | |
 | --- | --- |
@@ -621,7 +621,7 @@
 | HealthcareProvider | Mondzorgcentrum Lindenhof |
 | StartDateTime | |
 | EndDateTime | |
-| ProcedureType | Gebitsreiniging (code 'M01' from code system 'Vektis Prestatiecodelijst Mondzorg') |
+| ProcedureType | Gebitsreiniging, per vijf minuten (code 'M03' from code system 'Vektis Prestatiecodelijst Mondzorg') |
 | ProcedureMethod | |
 | ProcedureAnatomicalLocation.Location | |
 | ProcedureAnatomicalLocation.Laterality | |
