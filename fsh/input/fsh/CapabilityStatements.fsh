@@ -730,7 +730,7 @@ Usage: #definition
   * mode = #server
   * documentation = "Minimal requirements for a server to fulfill the 'Serve Procedure' transaction (system role: MZ-PRB-1.0.0)."
   * resource[+]
-    * type = #Observation
+    * type = #Procedure
     * supportedProfile = "http://medmij.nl/fhir/StructureDefinition/mz-Procedure"
     * interaction
       * code = #search-type
