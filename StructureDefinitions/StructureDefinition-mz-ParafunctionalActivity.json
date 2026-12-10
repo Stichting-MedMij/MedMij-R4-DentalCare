@@ -73,8 +73,7 @@
             }
           ],
           "rules": "open"
-        },
-        "min": 1
+        }
       },
       {
         "id": "Observation.meta.tag:careType",
@@ -85,7 +84,7 @@
         "alias": [
           "Zorgtype"
         ],
-        "min": 1,
+        "min": 0,
         "max": "*",
         "binding": {
           "strength": "required",
