@@ -63,8 +63,8 @@ Usage: #example
   * individual = Reference(DentalCare-PractitionerRole-Dijkstra) "B. Dijkstra, Orthodontist"
     * type = "PractitionerRole"
 * period
-  * start = "2025-08-01T09:00:00+01:00"
-  * end = "2025-08-01T09:30:00+01:00"
+  * start = "2025-08-01T09:00:00+02:00"
+  * end = "2025-08-01T09:30:00+02:00"
 * location
   * location = Reference(DentalCare-Location-Orthodontiepraktijk-Dijkstra) "Orthodontiepraktijk Dijkstra"
     * type = "Location"

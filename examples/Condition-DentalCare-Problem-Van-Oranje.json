@@ -97,8 +97,8 @@
     "display": "Erik van Oranje",
     "type": "Patient"
   },
-  "onsetDateTime": "2025-05-20T10:00:00+01:00",
-  "recordedDate": "2025-05-20T10:15:00+01:00",
+  "onsetDateTime": "2025-05-20T10:00:00+02:00",
+  "recordedDate": "2025-05-20T10:15:00+02:00",
   "asserter": {
     "reference": "PractitionerRole/DentalCare-PractitionerRole-De-Koning",
     "display": "A.B.D.O. de Koning, Tandarts",
