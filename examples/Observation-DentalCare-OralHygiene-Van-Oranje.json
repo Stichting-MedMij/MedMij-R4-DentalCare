@@ -38,7 +38,7 @@
     "display": "Erik van Oranje",
     "type": "Patient"
   },
-  "effectiveDateTime": "2025-05-20T10:45:00+01:00",
+  "effectiveDateTime": "2025-05-20T10:45:00+02:00",
   "performer": [
     {
       "reference": "PractitionerRole/DentalCare-PractitionerRole-Vermeer",

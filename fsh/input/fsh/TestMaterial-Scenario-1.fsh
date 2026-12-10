@@ -15,7 +15,7 @@ Usage: #example
 * code = $SCT#413347006 "bevinding betreffende lichamelijke toestand volgens classificatie van American Society of Anesthesiologists"
 * subject = Reference(DentalCare-Patient-Van-Oranje) "Erik van Oranje"
   * type = "Patient"
-* effectiveDateTime = "2025-06-03T09:05:00+01:00"
+* effectiveDateTime = "2025-06-03T09:05:00+02:00"
 * performer = Reference(DentalCare-PractitionerRole-De-Koning) "A.B.D.O. de Koning, Tandarts"
   * type = "PractitionerRole"
 * valueCodeableConcept = $SCT#413495001 "ASA-score 1"
@@ -37,7 +37,7 @@ Usage: #example
 * code = $SCT#74024006 "vatbaarheid voor cariës"
 * subject = Reference(DentalCare-Patient-Van-Oranje) "Erik van Oranje"
   * type = "Patient"
-* effectiveDateTime = "2025-05-20T10:30:00+01:00"
+* effectiveDateTime = "2025-05-20T10:30:00+02:00"
 * performer = Reference(DentalCare-PractitionerRole-De-Koning) "A.B.D.O. de Koning, Tandarts"
   * type = "PractitionerRole"
 * valueCodeableConcept = $SCT#35105006 "verhoogd"
@@ -59,7 +59,7 @@ Usage: #example
 * code = $SCT#440271000146100 "'dental fitness' volgens NAVO-classificatiesysteem"
 * subject = Reference(DentalCare-Patient-Van-Oranje) "Erik van Oranje"
   * type = "Patient"
-* effectiveDateTime = "2025-05-20T10:15:00+01:00"
+* effectiveDateTime = "2025-05-20T10:15:00+02:00"
 * performer = Reference(DentalCare-PractitionerRole-De-Koning) "A.B.D.O. de Koning, Tandarts"
   * type = "PractitionerRole"
 * valueCodeableConcept
@@ -89,8 +89,8 @@ Usage: #example
   * individual = Reference(DentalCare-PractitionerRole-De-Koning) "A.B.D.O. de Koning, Tandarts"
     * type = "PractitionerRole"
 * period
-  * start = "2026-05-20T10:00:00+01:00"
-  * end = "2026-05-20T11:00:00+01:00"
+  * start = "2026-05-20T10:00:00+02:00"
+  * end = "2026-05-20T11:00:00+02:00"
 * reasonCode[deviatingResult]
   * extension[commentContactReason]
     * valueString = "Jaarlijkse periodiek preventief onderzoek"
@@ -122,8 +122,8 @@ Usage: #example
   * individual = Reference(DentalCare-PractitionerRole-De-Koning) "A.B.D.O. de Koning, Tandarts"
     * type = "PractitionerRole"
 * period
-  * start = "2025-05-20T10:00:00+01:00"
-  * end = "2025-05-20T11:00:00+01:00"
+  * start = "2025-05-20T10:00:00+02:00"
+  * end = "2025-05-20T11:00:00+02:00"
 * reasonReference[problem] = Reference(DentalCare-Problem-Van-Oranje) "Cariës rechterbovenkies"
   * type = "Condition"
   * extension[commentContactReason]
@@ -151,7 +151,7 @@ Usage: #example
 * code = $SCT#364126007 "status van mondhygiëne"
 * subject = Reference(DentalCare-Patient-Van-Oranje) "Erik van Oranje"
   * type = "Patient"
-* effectiveDateTime = "2025-05-20T10:45:00+01:00"
+* effectiveDateTime = "2025-05-20T10:45:00+02:00"
 * performer = Reference(DentalCare-PractitionerRole-Vermeer) "S. Vermeer, Mondhygiënist"
   * type = "PractitionerRole"
 * valueCodeableConcept = $SCT#556001 "slecht"
@@ -171,7 +171,7 @@ Usage: #example
 * code = $SCT#110353005 "parafunctionele gewoonte"
 * subject = Reference(DentalCare-Patient-Van-Oranje) "Erik van Oranje"
   * type = "Patient"
-* effectiveDateTime = "2025-05-20T10:10:00+01:00"
+* effectiveDateTime = "2025-05-20T10:10:00+02:00"
 * performer = Reference(DentalCare-PractitionerRole-De-Koning) "A.B.D.O. de Koning, Tandarts"
   * type = "PractitionerRole"
 * valueString = "Overmatig knarsen bij stress"
@@ -269,7 +269,7 @@ Usage: #example
 * code = $SCT#540501000146103 "score op periodieke parodontale screening"
 * subject = Reference(DentalCare-Patient-Van-Oranje) "Erik van Oranje"
   * type = "Patient"
-* effectiveDateTime = "2025-05-20T10:05:00+01:00"
+* effectiveDateTime = "2025-05-20T10:05:00+02:00"
 * performer = Reference(DentalCare-PractitionerRole-Vermeer) "S. Vermeer, Mondhygiënist"
   * type = "PractitionerRole"
 * valueCodeableConcept = $PeriodicPeriodontalScreeningScoreCodeSystemURL#ppsscore1 "Pockets 0-3 millimeter = in orde"
@@ -295,8 +295,8 @@ Usage: #example
 * subject = Reference(DentalCare-Patient-Van-Oranje) "Erik van Oranje"
   * type = "Patient"
 * performedPeriod
-  * start = "2025-06-03T09:00:00+01:00"
-  * end = "2025-06-03T09:45:00+01:00"
+  * start = "2025-06-03T09:00:00+02:00"
+  * end = "2025-06-03T09:45:00+02:00"
 * performer
   * actor = Reference(DentalCare-PractitionerRole-De-Koning) "A.B.D.O. de Koning, Tandarts"
     * type = "PractitionerRole"
@@ -332,8 +332,8 @@ Usage: #example
     * valueCodeableConcept = $SCT#24028007 "rechts"
 * subject = Reference(DentalCare-Patient-Van-Oranje) "Erik van Oranje"
   * type = "Patient"
-* onsetDateTime = "2025-05-20T10:00:00+01:00"
-* recordedDate = "2025-05-20T10:15:00+01:00"
+* onsetDateTime = "2025-05-20T10:00:00+02:00"
+* recordedDate = "2025-05-20T10:15:00+02:00"
 * asserter = Reference(DentalCare-PractitionerRole-De-Koning) "A.B.D.O. de Koning, Tandarts"
   * type = "PractitionerRole"
 * note
@@ -395,6 +395,9 @@ Usage: #example
   * value
     * extension[http://hl7.org/fhir/StructureDefinition/data-absent-reason]
       * valueCode = #masked // gemaskeerd BSN
+* identifier[1]
+  * system = "https://mondzorgcentrum-lindenhof.nl/fhir/NamingSystem/resource-business-identifier"
+  * value = "e082d361-85b0-43c3-b53a-50b878e3effe"
 * name[nameInformation]
   * extension[nameUsage]
     * valueCode = $HumanNameAssemblyOrder#NL1
