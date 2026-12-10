@@ -395,6 +395,9 @@ Usage: #example
   * value
     * extension[http://hl7.org/fhir/StructureDefinition/data-absent-reason]
       * valueCode = #masked // gemaskeerd BSN
+* identifier[1]
+  * system = "https://mondzorgcentrum-lindenhof.nl/fhir/NamingSystem/resource-business-identifier"
+  * value = "e082d361-85b0-43c3-b53a-50b878e3effe"
 * name[nameInformation]
   * extension[nameUsage]
     * valueCode = $HumanNameAssemblyOrder#NL1
