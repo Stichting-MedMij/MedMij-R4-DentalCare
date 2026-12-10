@@ -26,7 +26,7 @@
       }
     },
     {
-      "system": "https://orsushthodontiepraktijk-dijkstra.nl/fhir/NamingSystem/resource-business-identifier",
+      "system": "https://orthodontiepraktijk-dijkstra.nl/fhir/NamingSystem/resource-business-identifier",
       "value": "1513e0a8-4c9e-4016-a319-016c477b0ca5"
     }
   ],
