@@ -20,7 +20,7 @@ Description: "ValueSet for caries risk."
 ValueSet: DentalFitness_VS
 Id: DentalFitness
 Title: "DentalFitness ValueSet."
-Description: "ValueSet for dental fitness according to the NATO classification system."
+Description: "ValueSet for Dental Fitness according to the NATO classification system."
 * insert DefaultNarrative
 * ^identifier.use = #official
 * ^identifier.system = $URI

@@ -38,13 +38,13 @@ Description: "Dental fitness according to the NATO classification system."
   * ^alias = "Patiënt"
 * effectiveDateTime 1..1
   * ^short = "EffectiveDateTime"
-  * ^definition = "The date and time at which the dental fitness was determined."
+  * ^definition = "The date and time at which the Dental Fitness was determined."
   * ^alias[0] = "Tijdsindicatie"
   * ^alias[1] = "DatumTijd"
   * ^alias[2] = "DentalFitnessDatumTijd"
 * performer only Reference(Practitioner or PractitionerRole or Organization or CareTeam or Patient or RelatedPerson or http://nictiz.nl/fhir/StructureDefinition/nl-core-HealthProfessional-PractitionerRole)
   * ^short = "Performer"
-  * ^definition = "The health professional who determined the dental fitness."
+  * ^definition = "The health professional who determined the Dental Fitness."
   * ^comment = """
     Each occurrence of the zib HealthProfessional is normally represented by _two_ FHIR resources: a PractitionerRole resource (instance of [nl-core-HealthProfessional-PractitionerRole](http://nictiz.nl/fhir/StructureDefinition/nl-core-HealthProfessional-PractitionerRole)) and a Practitioner resource (instance of [nl-core-HealthProfessional-Practitioner](http://nictiz.nl/fhir/StructureDefinition/nl-core-HealthProfessional-Practitioner)). The Practitioner resource is referenced from the PractitionerRole instance. For this reason, sending systems should fill the reference to the PractitionerRole instance here, and not the Practitioner resource. Receiving systems can then retrieve the reference to the Practitioner resource from that PractitionerRole instance.
     
@@ -54,12 +54,12 @@ Description: "Dental fitness according to the NATO classification system."
 * valueCodeableConcept 1..1
 * valueCodeableConcept from DentalFitness_VS (required)
   * ^short = "DentalFitnessValue"
-  * ^definition = "The dental fitness."
+  * ^definition = "The Dental Fitness."
   * ^alias = "DentalFitnessWaarde"
 * note
   * text
     * ^short = "Comment"
-    * ^definition = "Comment on the dental fitness, including comments on for example the circumstances and/or disruptive factors that may influence the result."
+    * ^definition = "Comment on the Dental Fitness, including comments on for example the circumstances and/or disruptive factors that may influence the result."
     * ^alias = "Toelichting"
 
 Mapping: MzDentalFitnessMedMijCore-130

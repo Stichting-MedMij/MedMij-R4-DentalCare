@@ -4,7 +4,7 @@
   "name": "DentalFitness",
   "id": "DentalFitness",
   "title": "DentalFitness ValueSet.",
-  "description": "ValueSet for dental fitness according to the NATO classification system.",
+  "description": "ValueSet for Dental Fitness according to the NATO classification system.",
   "url": "http://medmij.nl/fhir/ValueSet/DentalFitness",
   "text": {
     "status": "empty",

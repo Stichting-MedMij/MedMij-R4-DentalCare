@@ -2,14 +2,14 @@
 topic: DentalFitness
 ---
 
-# Retrieve Dental Care - Dental fitness
+# Retrieve Dental Care - Dental Fitness
 
 ## Overview
 | | |
 | --- | --- |
 | **Id** | 89 |
-| **Data service name without version (English)** | Retrieve Dental Care - Dental fitness |
-| **Data service name without version (Dutch)** | Verzamelen Mondzorg - Dental fitness |
+| **Data service name without version (English)** | Retrieve Dental Care - Dental Fitness |
+| **Data service name without version (Dutch)** | Verzamelen Mondzorg - Dental Fitness |
 | **Data service version** | 1.0.0 |
 | **System role(s)** | MZ-DFR-1.0.0 (PHR) <br/> MZ-DFB-1.0.0 (XIS) |
 | **Used in Implementation Guide(s)** | [Dental Care](https://simplifier.net/medmij-r4-dental-care/) |
