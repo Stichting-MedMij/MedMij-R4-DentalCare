@@ -1,4 +1,6 @@
 - name: Functioneel ontwerp
   filename: Functional-design.page.md
-- name: Weergaverichtlijn
+- name: Functionele eisen
+  filename: Requirements.page.md
+- name: Weergavevoorbeelden
   filename: Display-guideline.page.md
