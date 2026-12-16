@@ -71,6 +71,7 @@ Hieronder wordt voor alle CIM's relevant voor mondzorg een voorbeeld in tabelvor
 | Begintijd | 09:00 |
 | Einddatum | 01-01-2024 |
 | Eindtijd | 10:00 |
+| Reden contact | Bloedend tandvlees |
 | Toelichting reden contact | Extra controle vanwege bloedend tandvlees |
 | Zorgverlener | A.B. Janssen <br/> Tandarts |
 | Zorgorganisatie | Tendens |
@@ -103,10 +104,10 @@ Hieronder wordt voor alle CIM's relevant voor mondzorg een voorbeeld in tabelvor
 
 <u>Overzichtsscherm</u>
 
-| Naam betaler/verzekeraar | Zorgorganisatie |
+| Naam betaler/verzekeraar |
 | --- | --- |
-| Zorgkantoor Groningen | Tendens |
-| J.L. Teunissen | Tendens |
+| Zorgkantoor Groningen |
+| J.L. Teunissen |
 
 <u>Detailscherm</u>
 
@@ -122,7 +123,6 @@ Hieronder wordt voor alle CIM's relevant voor mondzorg een voorbeeld in tabelvor
 | Soort verzekering | |
 | Identificatienummer | |
 | Nummer verzekerde | |
-| Zorgorganisatie | Tendens |
 
 <u>Detailscherm</u>
 
@@ -138,7 +138,6 @@ Hieronder wordt voor alle CIM's relevant voor mondzorg een voorbeeld in tabelvor
 | Soort verzekering | Basis verzekering |
 | Identificatienummer | 3332 |
 | Nummer verzekerde | 2312312312 |
-| Zorgorganisatie | Tendens |
 
 <br/>
 
@@ -146,11 +145,11 @@ Hieronder wordt voor alle CIM's relevant voor mondzorg een voorbeeld in tabelvor
 
 <u>Overzichtsscherm</u>
 
-| Doel behandeling | Datum | Prioriteit | Zorgorganisatie |
-| --- | --- | --- | --- |
-| Tandvleesontsteking behandelen | 04-04-2024 | Hoge prioriteit | Tendens |
-| Vullen gaatje rechterkies | 05-05-2025 | Lage prioriteit | Tendens |
-| Kan kauwen: zonder pijn | 15-12-2024 | | Tendens |
+| Doel behandeling | Datum | Zorgorganisatie |
+| --- | --- | --- |
+| Tandvleesontsteking behandelen | 04-04-2024 | Tendens |
+| Vullen gaatje rechterkies | 05-05-2025 | Tendens |
+| Kan kauwen: zonder pijn | 15-12-2024 | Tendens |
 
 <u>Detailscherm</u>
 
@@ -242,7 +241,7 @@ Hieronder wordt voor alle CIM's relevant voor mondzorg een voorbeeld in tabelvor
 
 <u>Overzichtsscherm</u>
 
-| Schadelijke gewoonte met tanden | Datum | Zorgverlener | Uitleg | Zorgorganisatie |
+| Parafunctionele activiteit | Datum | Zorgverlener | Uitleg | Zorgorganisatie |
 | --- | --- | --- | --- | --- |
 | Overmatig knarsen bij stress | 01-01-2024 | A.B. Janssen <br/> Tandarts | Hier komt een tekst te staan die extra uitleg geeft. | Tendens |
 | Erosie door het drinken van vruchtensap | 01-12-2023 | A.B. Janssen <br/> Tandarts | Hier komt een tekst te staan die extra uitleg geeft. | Tendens |
@@ -251,7 +250,7 @@ Hieronder wordt voor alle CIM's relevant voor mondzorg een voorbeeld in tabelvor
 
 | Geselecteerde regel: Overmatig knarsen bij stress | |
 | --- | --- |
-| Schadelijke gewoonte met tanden | Overmatig knarsen bij stress |
+| Parafunctionele activiteit | Overmatig knarsen bij stress |
 | Datum | 01-01-2024 |
 | Uitleg | Hier komt een tekst te staan die extra uitleg geeft. |
 | Zorgverlener | A.B. Janssen <br/> Tandarts |
