@@ -32,10 +32,10 @@ Description: "ValueSet for Dental Fitness according to the NATO classification s
 * $SCT#440351000146101 "klasse 0"
   * ^designation[0].language = #nl-NL
   * ^designation[0].use = $SCT#900000000000013009 "Synonym"
-  * ^designation[0].value = "nooit gezien door een defensietandarts"
+  * ^designation[0].value = "nooit gezien door een tandarts"
   * ^designation[1].language = #en-US
   * ^designation[1].use = $SCT#900000000000013009 "Synonym"
-  * ^designation[1].value = "never seen by a military dentist"
+  * ^designation[1].value = "never seen by a dentist"
 * $SCT#258392002 "klasse 1"
   * ^designation[0].language = #nl-NL
   * ^designation[0].use = $SCT#900000000000013009 "Synonym"

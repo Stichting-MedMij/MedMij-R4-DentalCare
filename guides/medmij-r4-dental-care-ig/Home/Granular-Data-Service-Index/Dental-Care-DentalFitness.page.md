@@ -25,6 +25,12 @@ The Logical Model is included below.
 {{page:resource-lm-view-tree, canonical:http://medmij.nl/fhir/StructureDefinition/mz-lm-DentalFitness}}
 
 ## Technical specification
+---
+
+> **Note:** During the review of the granular data services within Dental Care (version 1.0.0-rc.2) by the [HL7 FHIR-NL Validatieteam](https://jira.hl7.org/browse/HN-211), it was advised to remove SNOMED code _440351000146101_ from the DentalFitness ValueSet that is bound on `Observation.valueCodeableConcept`, and instead use code _not-performed_ on `Observation.dataAbsentReason` to convey the fact that no Dental Fitness has been determined by a dentist. This would ensure compatibility with the NATO guideline. It was, however, unfeasible to realize this for the current version of this data service.
+
+---
+
 | | |
 | --- | --- |
 | **FHIR profile(s)** | {{pagelink: FHIRProfilesIndex, text: <text>http://medmij.nl/fhir/StructureDefinition/mz-DentalFitness</text>, anchor: MzDentalFitness}} |
