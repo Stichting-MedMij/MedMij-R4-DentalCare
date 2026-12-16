@@ -85,14 +85,14 @@ Hieronder wordt voor alle CIM's relevant voor mondzorg een voorbeeld in tabelvor
 
 | Score gezondheid (ASA) | Datum | Zorgverlener | Uitleg | Zorgorganisatie |
 | --- | --- | --- | --- | --- |
-| ASA-score 1 Gezonde patiënt | 01-01-2024 | A.B. Janssen <br/> Tandarts | Hier komt een tekst te staan die extra uitleg geeft. | Tendens |
-| ASA-score 2 Milde systemische aandoening zonder belemmering | 01-12-2023 | A.B. Janssen <br/> Tandarts | Hier komt een tekst te staan die extra uitleg geeft. | Tendens |
+| ASA-score 1: Gezond | 01-01-2024 | A.B. Janssen <br/> Tandarts | Hier komt een tekst te staan die extra uitleg geeft. | Tendens |
+| ASA-score 2: Lichte ziekte, zonder beperkingen in het dagelijks leven | 01-12-2023 | A.B. Janssen <br/> Tandarts | Hier komt een tekst te staan die extra uitleg geeft. | Tendens |
 
 <u>Detailscherm</u>
 
-| Geselecteerde regel: ASA-score 1 Gezonde patiënt | |
+| Geselecteerde regel: ASA-score 1: Gezond | |
 | --- | --- |
-| Score gezondheid (ASA) | ASA-score 1 Gezonde patiënt |
+| Score gezondheid (ASA) | ASA-score 1: Gezond |
 | Datum | 01-01-2024 |
 | Uitleg | Hier komt een tekst te staan die extra uitleg geeft. |
 | Zorgverlener | A.B. Janssen <br/> Tandarts |
@@ -202,13 +202,13 @@ Hieronder wordt voor alle CIM's relevant voor mondzorg een voorbeeld in tabelvor
 
 | Dental Fitness-score | Datum | Zorgverlener | Uitleg | Zorgorganisatie |
 | --- | --- | --- | --- | --- |
-| Klasse 1: vereist geen tandheelkundige behandeling | 01-01-2024 | A.B. Janssen <br/> Tandarts | Hier komt een tekst te staan die extra uitleg geeft. | Tendens |
+| Klasse 1: vereist geen tandheelkundige behandeling / laag risico voor tandheelkundige noodgevallen | 01-01-2024 | A.B. Janssen <br/> Tandarts | Hier komt een tekst te staan die extra uitleg geeft. | Tendens |
 
 <u>Detailscherm</u>
 
-| Geselecteerde regel: Klasse 1: vereist geen tandheelkundige behandeling | |
+| Geselecteerde regel: Klasse 1: vereist geen tandheelkundige behandeling / laag risico voor tandheelkundige noodgevallen | |
 | --- | --- |
-| Dental Fitness-score | Klasse 1: vereist geen tandheelkundige behandeling |
+| Dental Fitness-score | Klasse 1: vereist geen tandheelkundige behandeling / laag risico voor tandheelkundige noodgevallen |
 | Datum | 01-01-2024 |
 | Uitleg | Hier komt een tekst te staan die extra uitleg geeft. |
 | Zorgverlener | A.B. Janssen <br/> Tandarts |
