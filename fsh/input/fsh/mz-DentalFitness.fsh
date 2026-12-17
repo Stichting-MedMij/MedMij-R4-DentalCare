@@ -4,7 +4,7 @@ Profile: MzDentalFitness
 Parent: Observation
 Id: mz-DentalFitness
 Title: "mz DentalFitness"
-Description: "Dental fitness according to the NATO classification system."
+Description: "Dental Fitness according to the NATO classification system."
 * insert DefaultNarrative
 * ^status = #active
 * insert PublisherAndContact
@@ -12,7 +12,7 @@ Description: "Dental fitness according to the NATO classification system."
 * insert Copyright
 * .
   * ^short = "DentalFitness"
-  * ^definition = "Dental fitness according to the NATO classification system."
+  * ^definition = "Dental Fitness according to the NATO classification system."
   * ^alias = "DentalFitness"
 * meta
   * tag
