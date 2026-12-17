@@ -29,7 +29,7 @@
       ]
     }
   ],
-  "description": "Dental fitness according to the NATO classification system.",
+  "description": "Dental Fitness according to the NATO classification system.",
   "purpose": "This LogicalModel represents the DentalFitness Clinical Information Model (CIM) for patient use cases in the context of Dental Care. It is based on the [AMedP-4.4 standard](https://www.coemed.org/files/stanags/03_AMEDP/AMedP-4.4_EDB_V1_E.pdf) authored by NATO.",
   "copyright": "Copyright and related rights waived via CC0, https://creativecommons.org/publicdomain/zero/1.0/. This does not apply to information from third parties, for example a medical terminology system. The implementer alone is responsible for identifying and obtaining any necessary licenses or authorizations to utilize third party IP in connection with the specification or otherwise.",
   "fhirVersion": "4.0.1",
@@ -55,7 +55,7 @@
         "id": "mz-lm-DentalFitness",
         "path": "mz-lm-DentalFitness",
         "short": "DentalFitness",
-        "definition": "Dental fitness according to the NATO classification system.",
+        "definition": "Dental Fitness according to the NATO classification system.",
         "alias": [
           "DentalFitness"
         ],
@@ -76,8 +76,8 @@
         "id": "mz-lm-DentalFitness.Effective[x]:EffectiveDateTime",
         "path": "mz-lm-DentalFitness.Effective[x]",
         "sliceName": "EffectiveDateTime",
-        "short": "Dental fitness date/time",
-        "definition": "The date and time at which the dental fitness was determined.",
+        "short": "Dental Fitness date/time",
+        "definition": "The date and time at which the Dental Fitness was determined.",
         "alias": [
           "DentalFitnessDatumTijd"
         ],
@@ -107,8 +107,8 @@
       {
         "id": "mz-lm-DentalFitness.DentalFitnessValue",
         "path": "mz-lm-DentalFitness.DentalFitnessValue",
-        "short": "Dental fitness value",
-        "definition": "The dental fitness.",
+        "short": "Dental Fitness value",
+        "definition": "The Dental Fitness.",
         "alias": [
           "DentalFitnessWaarde"
         ],
@@ -140,7 +140,7 @@
         "id": "mz-lm-DentalFitness.Performer",
         "path": "mz-lm-DentalFitness.Performer",
         "short": "Performer",
-        "definition": "The health professional who determined the dental fitness.",
+        "definition": "The health professional who determined the Dental Fitness.",
         "alias": [
           "Uitvoerder"
         ],
@@ -166,7 +166,7 @@
         "id": "mz-lm-DentalFitness.Comment",
         "path": "mz-lm-DentalFitness.Comment",
         "short": "Comment",
-        "definition": "Comment on the dental fitness, including comments on for example the circumstances and/or disruptive factors that may influence the result.",
+        "definition": "Comment on the Dental Fitness, including comments on for example the circumstances and/or disruptive factors that may influence the result.",
         "alias": [
           "Toelichting"
         ],

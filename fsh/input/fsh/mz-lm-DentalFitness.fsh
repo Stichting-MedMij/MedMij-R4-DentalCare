@@ -4,7 +4,7 @@ Logical: MzLmDentalFitness
 Parent: http://medmij.nl/fhir/StructureDefinition/medmij-core-lm-Base
 Id: mz-lm-DentalFitness
 Title: "DentalFitness"
-Description: "Dental fitness according to the NATO classification system."
+Description: "Dental Fitness according to the NATO classification system."
 * insert DefaultNarrative
 * ^identifier.use = #official
 * ^identifier.system = $URI
@@ -17,17 +17,17 @@ Description: "Dental fitness according to the NATO classification system."
 * .
   * ^alias = "DentalFitness"
 * EffectiveDateTime 1..1
-  * ^short = "Dental fitness date/time"
-  * ^definition = "The date and time at which the dental fitness was determined."
+  * ^short = "Dental Fitness date/time"
+  * ^definition = "The date and time at which the Dental Fitness was determined."
   * ^alias = "DentalFitnessDatumTijd"
 * EffectivePeriod 0..0
 * CareType 1..*
-* DentalFitnessValue 1..1 CodeableConcept "Dental fitness value" "The dental fitness."
+* DentalFitnessValue 1..1 CodeableConcept "Dental Fitness value" "The Dental Fitness."
 * DentalFitnessValue from DentalFitness_VS (required)
   * ^alias = "DentalFitnessWaarde"
-* Performer 0..1 Reference(MedMijCoreLmHealthProfessional) "Performer" "The health professional who determined the dental fitness."
+* Performer 0..1 Reference(MedMijCoreLmHealthProfessional) "Performer" "The health professional who determined the Dental Fitness."
   * ^alias = "Uitvoerder"
-* Comment 0..* string "Comment" "Comment on the dental fitness, including comments on for example the circumstances and/or disruptive factors that may influence the result."
+* Comment 0..* string "Comment" "Comment on the Dental Fitness, including comments on for example the circumstances and/or disruptive factors that may influence the result."
   * ^alias = "Toelichting"
 
 Mapping: MzLmDentalFitnessMedMij-100
