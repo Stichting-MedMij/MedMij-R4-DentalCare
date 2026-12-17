@@ -1,17 +1,17 @@
 ---
-topic: FunctioneleEisen
+topic: Weergaverichtlijn
 ---
 
-# Functionele eisen
+# Weergaverichtlijn
 
 ## Inleiding
-Deze functionele eisen zijn opgesteld voor de PGO's in het kader van gegevensdienst Mondzorg. Ze beschrijven de minimale eisen waaraan voldaan moet worden om deze gegevensdienst correct te ondersteunen. Hieraan moet door een PGO altijd worden voldaan om gekwalificeerd te worden voor de gegevensdienst.
+Deze weergaverichtlijn is opgesteld voor de PGO's in het kader van gegevensdienst Mondzorg. Deze beschrijft adviezen waaraan bij voorkeur wordt voldaan om deze gegevensdienst correct te ondersteunen. Het streven is om deze richtlijn in de toekomst als blauwdruk te gebruiken voor een set functionele eisen waaraan een PGO altijd moet voldoen om gekwalificeerd te worden voor de gegevensdienst.
 
-Naast de functionele eisen zijn ter ondersteuning ook {{pagelink: Weergavevoorbeelden, text: weergavevoorbeelden}} opgesteld. De weergavevoorbeelden bestaan uit visuele richtlijnen en UX-voorbeelden die aangeven hoe deze functionaliteit patiëntvriendelijk kan worden gepresenteerd.
+Naast de weergaverichtlijn zijn ter ondersteuning ook {{pagelink: Weergavevoorbeelden, text: weergavevoorbeelden}} opgesteld. De weergavevoorbeelden bestaan uit visuele richtlijnen en UX-voorbeelden die aangeven hoe de functionaliteit patiëntvriendelijk kan worden gepresenteerd.
 
-In deze functionele eisen wordt de term _instantie_ of _instantie van een CIM_ gebruikt. Hiermee wordt één ingevulde set van gegevens bedoeld die is opgebouwd volgens het model van de CIM, zoals een enkele bloeddrukmeting van een persoon op een bepaald moment. Bij granulaire gegevensuitwisseling worden dus één of meerdere instanties van een CIM uitgewisseld, en niet de CIM zelf.
+In deze weergaverichtlijn wordt de term _instantie_ of _instantie van een CIM_ gebruikt. Hiermee wordt één ingevulde set van gegevens bedoeld die is opgebouwd volgens het model van de CIM, zoals een enkele bloeddrukmeting van een persoon op een bepaald moment. Bij granulaire gegevensuitwisseling worden dus één of meerdere instanties van een CIM uitgewisseld, en niet de CIM zelf.
 
-## Eisen voor PGO
+## Richtlijnen voor PGO
 | ID | Als (rol) | Wil ik (functie) | Zodat ik (doel) |
 | --- | --- | --- | --- |
 | 1 | Zorggebruiker | Alle beschikbaar gestelde instanties van een CIM in het bijbehorende overzicht op chronologische volgorde zien | Niet hoef te sorteren om de juiste gegevens te vinden |

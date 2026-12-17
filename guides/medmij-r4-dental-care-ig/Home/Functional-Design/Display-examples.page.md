@@ -12,7 +12,7 @@ De weergavevoorbeelden hebben als doel om duidelijke handvatten te bieden voor e
 - gebruiken van begrijpelijke en patiëntvriendelijke termen en toelichtingen;
 - structureren en presenteren van een overzicht van beeldgegevens op een manier die aansluit bij de informatiebehoefte van PGO-gebruikers.
 
-Naast de weergavevoorbeelden zijn ook {{pagelink: FunctioneleEisen, text: functionele eisen}} opgesteld. De functionele eisen bevatten de minimale eisen waaraan een PGO moet voldoen en de weergavevoorbeelden bestaan daaropvolgend uit visuele en UX-uitwerkingen die aangeven hoe deze functionaliteit patiëntvriendelijk kan worden gepresenteerd.
+Naast de weergavevoorbeelden is ook een {{pagelink: Weergaverichtlijn, text: weergaverichtlijn}} opgesteld. De weergaverichtlijn beschrijft adviezen waaraan bij voorkeur wordt voldaan om deze gegevensdienst correct te ondersteunen en de weergavevoorbeelden bestaan daaropvolgend uit visuele en UX-uitwerkingen die aangeven hoe de functionaliteit patiëntvriendelijk kan worden gepresenteerd.
 
 ## Weergave in PGO
 Nadat de gebruiker beschikbare mondzorggegevens heeft opgehaald bij één of meerdere zorgaanbieders, kan de gebruiker vanuit het hoofdmenu navigeren naar de overzichtsschermen waar deze gegevens kunnen worden bekeken.
