@@ -9,19 +9,21 @@ Deze functionele eisen zijn opgesteld voor de PGO's in het kader van gegevensdie
 
 Naast de functionele eisen zijn ter ondersteuning ook {{pagelink: Weergavevoorbeelden, text: weergavevoorbeelden}} opgesteld. De weergavevoorbeelden bestaan uit visuele richtlijnen en UX-voorbeelden die aangeven hoe deze functionaliteit patiëntvriendelijk kan worden gepresenteerd.
 
+In deze functionele eisen wordt de term _instantie_ of _instantie van een CIM_ gebruikt. Hiermee wordt één ingevulde set van gegevens bedoeld die is opgebouwd volgens het model van de CIM, zoals een enkele bloeddrukmeting van een persoon op een bepaald moment. Bij granulaire gegevensuitwisseling worden dus één of meerdere instanties van een CIM uitgewisseld, en niet de CIM zelf.
+
 ## Eisen voor PGO
 | ID | Als (rol) | Wil ik (functie) | Zodat ik (doel) |
 | --- | --- | --- | --- |
-| 1 | Zorggebruiker | Alle beschikbaar gestelde gegevens per CIM in het bijbehorende overzicht op chronologische volgorde zien | Niet hoef te sorteren om de juiste gegevens te vinden |
+| 1 | Zorggebruiker | Alle beschikbaar gestelde instanties van een CIM in het bijbehorende overzicht op chronologische volgorde zien | Niet hoef te sorteren om de juiste gegevens te vinden |
 
 | Acceptatiecriteria | Beschrijving |
 | --- | --- |
-| 1. | Alle beschikbaar gestelde gegevens per CIM worden in het bijbehorende overzichtsscherm automatisch gesorteerd op de medisch relevante datum (Tijdsindicatie, medmij-core-dataelement-118, of een equivalent concept wanneer de CIM een zib is), van meest recent naar minst recent (indien beschikbaar). |
+| 1. | Alle beschikbaar gestelde instanties van een CIM worden in het bijbehorende overzichtsscherm automatisch gesorteerd op de medisch relevante datum (Tijdsindicatie, medmij-core-dataelement-118, of een equivalent concept wanneer de CIM een zib is), van meest recent naar minst recent (indien beschikbaar). |
 | 2. | De sortering kan handmatig worden gewijzigd. |
 | 3. | De sortering blijft behouden bij filteracties door de gebruiker. |
-| 4. | De medisch relevante datum wordt zichtbaar getoond bij ieder gegeven. |
-| 5. | Indien twee gegevens dezelfde medisch relevante datum hebben, worden ze op tijdstip gesorteerd (indien beschikbaar). |
-| 6. | De sortering blijft behouden na openen en sluiten van het detailscherm van een specifiek gegeven. |
+| 4. | De medisch relevante datum wordt zichtbaar getoond bij iedere instantie. |
+| 5. | Indien twee instanties dezelfde medisch relevante datum hebben, worden ze op tijdstip gesorteerd (indien beschikbaar). |
+| 6. | De sortering blijft behouden na openen en sluiten van het detailscherm van een specifieke instantie. |
 
 | ID | Als (rol) | Wil ik (functie) | Zodat ik (doel) |
 | --- | --- | --- | --- |
@@ -31,9 +33,9 @@ Naast de functionele eisen zijn ter ondersteuning ook {{pagelink: Weergavevoorbe
 | --- | --- |
 | 1. | De gebruiker kan een datumfilter instellen in het overzichtsscherm van een CIM (bijvoorbeeld via datumselectie, periode of jaar). Dit datumfilter werkt op de medisch relevante datum (Tijdsindicatie, medmij-core-dataelement-118, of een equivalent concept wanneer de CIM een zib is). |
 | 2. | Voor de overige datavelden in het overzichtsscherm is het mogelijk om te filteren op één of meerdere waarden. Datavelden die leiden tot een te lange lijst van filterwaarden vormen een uitzondering. |
-| 3. | Er is standaard geen filter actief; alle gegevens worden getoond tot de gebruiker zelf filtert. |
+| 3. | Er is standaard geen filter actief; alle instanties worden getoond tot de gebruiker zelf filtert. |
 | 4. | Na toepassing van een filter wordt het overzicht direct bijgewerkt zonder paginaverversing. |
-| 5. | De filtering blijft behouden na openen en sluiten van het detailscherm van een specifiek gegeven. |
+| 5. | De filtering blijft behouden na openen en sluiten van het detailscherm van een specifieke instantie. |
 
 | ID | Als (rol) | Wil ik (functie) | Zodat ik (doel) |
 | --- | --- | --- | --- |
@@ -56,6 +58,7 @@ Naast de functionele eisen zijn ter ondersteuning ook {{pagelink: Weergavevoorbe
 | 2. | Als er wordt gesorteerd op een datumveld, dan wordt het overzicht ververst en worden de gegevens getoond van meest recent naar minst recent, of andersom. |
 | 3. | Als er wordt gesorteerd op een numeriek veld, dan wordt het overzicht ververst en worden de gegevens getoond van klein naar groot, of andersom. |
 | 4. | Als er wordt gesorteerd op een tekstueel veld, dan wordt het overzicht ververst en worden de gegevens getoond op alfabetische volgorde, of andersom. |
+| 5. | De sortering blijft behouden na openen en sluiten van het detailscherm van een specifieke instantie. |
 
 | ID | Als (rol) | Wil ik (functie) | Zodat ik (doel) |
 | --- | --- | --- | --- |
