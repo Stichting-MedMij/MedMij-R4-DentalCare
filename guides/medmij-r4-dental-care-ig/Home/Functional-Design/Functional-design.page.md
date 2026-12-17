@@ -93,7 +93,7 @@ Het uitwisselen van gegevens tussen de verschillende systeemrollen gebeurt op ba
 
 Voor de technische specificaties, zie het {{pagelink: TD, text: technisch ontwerp}}.
 
-De onderstaande tabel geeft een overzicht van alle granulaire gegevensdiensten die van toepassing zijn voor Mondzorg. De gegevensdienst 'Verzamelen Mondzorg - Dental fitness' is uitsluitend voor de Defensie-context van toepassing. Merk op dat de domeinoverstijgende gegevensdiensten in de MedMij R4 Core IG worden beschreven, terwijl domeinspecifieke gegevensdiensten in deze IG worden beschreven.
+De onderstaande tabel geeft een overzicht van alle granulaire gegevensdiensten die van toepassing zijn voor Mondzorg. De gegevensdienst 'Verzamelen Mondzorg - Dental Fitness' is uitsluitend voor de Defensie-context van toepassing. Merk op dat de domeinoverstijgende gegevensdiensten in de MedMij R4 Core IG worden beschreven, terwijl domeinspecifieke gegevensdiensten in deze IG worden beschreven.
 
 | Id | Gegevensdienstnaam zonder versie | Versie |
 | --- | --- | --- | --- |
@@ -103,7 +103,7 @@ De onderstaande tabel geeft een overzicht van alle granulaire gegevensdiensten d
 | 86 | [Verzamelen MedMij Core - Betaler (zib2020/R4)](https://simplifier.net/guide/medmij-r4-core-ig/Home/Granular-Data-Service-Index/MedMij-Core-Payer?version=1.3.0) | 1.0.0 |
 | 87 | [Verzamelen MedMij Core - Behandeldoel (zib2020/R4)](https://simplifier.net/guide/medmij-r4-core-ig/Home/Granular-Data-Service-Index/MedMij-Core-TreatmentObjective?version=1.3.0) | 1.0.0 |
 | 88 | {{pagelink: CariesRisk, text: Verzamelen Mondzorg - Cariësrisico}} | 1.0.0 |
-| 89 | {{pagelink: DentalFitness, text: Verzamelen Mondzorg - Dental fitness}} | 1.0.0 |
+| 89 | {{pagelink: DentalFitness, text: Verzamelen Mondzorg - Dental Fitness}} | 1.0.0 |
 | 90 | {{pagelink: OralHygiene, text: Verzamelen Mondzorg - Mondhygiëne}} | 1.0.0
 | 91 | {{pagelink: ParafunctionalActivity, text: Verzamelen Mondzorg - Parafunctionele activiteit}} | 1.0.0 |
 | 92 | {{pagelink: PeriodicPeriodontalScreeningScore, text: Verzamelen Mondzorg - Periodieke Parodontale Screening-score}} | 1.0.0 |

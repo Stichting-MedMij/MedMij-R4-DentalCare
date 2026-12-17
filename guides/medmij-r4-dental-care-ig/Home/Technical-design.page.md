@@ -45,7 +45,7 @@ The table below gives an overview of all granular data services that are applica
 | 86 | [Retrieve MedMij Core - Payer (zib2020/R4)](https://simplifier.net/guide/medmij-r4-core-ig/Home/Granular-Data-Service-Index/MedMij-Core-Payer?version=1.3.0) | Verzamelen MedMij Core - Betaler (zib2020/R4) | 1.0.0 |
 | 87 | [Retrieve MedMij Core - Treatment objective (zib2020/R4)](https://simplifier.net/guide/medmij-r4-core-ig/Home/Granular-Data-Service-Index/MedMij-Core-TreatmentObjective?version=1.3.0) | Verzamelen MedMij Core - Behandeldoel (zib2020/R4) | 1.0.0 |
 | 88 | {{pagelink: CariesRisk, text: Retrieve Dental Care - Caries risk}} | Verzamelen Mondzorg - Cariësrisico | 1.0.0 |
-| 89 | {{pagelink: DentalFitness, text: Retrieve Dental Care - Dental fitness}} | Verzamelen Mondzorg - Dental fitness | 1.0.0 |
+| 89 | {{pagelink: DentalFitness, text: Retrieve Dental Care - Dental Fitness}} | Verzamelen Mondzorg - Dental Fitness | 1.0.0 |
 | 90 | {{pagelink: OralHygiene, text: Retrieve Dental Care - Oral hygiene}} | Verzamelen Mondzorg - Mondhygiëne | 1.0.0 |
 | 91 | {{pagelink: ParafunctionalActivity, text: Retrieve Dental Care - Parafunctional activity}} | Verzamelen Mondzorg - Parafunctionele activiteit | 1.0.0 |
 | 92 | {{pagelink: PeriodicPeriodontalScreeningScore, text: Retrieve Dental Care - Periodic Periodontal Screening score}} | Verzamelen Mondzorg - Periodieke Parodontale Screening-score | 1.0.0 |

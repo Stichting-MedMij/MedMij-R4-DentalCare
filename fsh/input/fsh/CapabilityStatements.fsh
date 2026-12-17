@@ -136,7 +136,7 @@ Usage: #definition
 * status = #active
 * date = "2026-10-08"
 * insert PublisherAndContactInstance
-* description = "This CapabilityStatement describes the minimal requirements for a client to fulfill the 'Retrieve Dental fitness' transaction within Dental Care."
+* description = "This CapabilityStatement describes the minimal requirements for a client to fulfill the 'Retrieve Dental Fitness' transaction within Dental Care."
 * purpose = "This CapabilityStatement is informative in nature and does not represent the minimum or maximum set of capabilities the client or server should support. The aim is to design the CapabilityStatement as complete as possible, however for the exact set of capabilities the implementation guide should be consulted."
 * insert CopyrightInstance
 * kind = #requirements
@@ -145,7 +145,7 @@ Usage: #definition
 * format[1] = #json
 * rest
   * mode = #client
-  * documentation = "Minimal requirements for a client to fulfill the 'Retrieve Dental fitness' transaction (system role: MZ-DFR-1.0.0)."
+  * documentation = "Minimal requirements for a client to fulfill the 'Retrieve Dental Fitness' transaction (system role: MZ-DFR-1.0.0)."
   * resource[+]
     * type = #Observation
     * supportedProfile = "http://medmij.nl/fhir/StructureDefinition/mz-DentalFitness"
@@ -200,7 +200,7 @@ Usage: #definition
 * status = #active
 * date = "2026-10-08"
 * insert PublisherAndContactInstance
-* description = "This CapabilityStatement describes the minimal requirements for a server to fulfill the 'Serve Dental fitness' transaction within Dental Care."
+* description = "This CapabilityStatement describes the minimal requirements for a server to fulfill the 'Serve Dental Fitness' transaction within Dental Care."
 * purpose = "This CapabilityStatement is informative in nature and does not represent the minimum or maximum set of capabilities the client or server should support. The aim is to design the CapabilityStatement as complete as possible, however for the exact set of capabilities the implementation guide should be consulted."
 * insert CopyrightInstance
 * kind = #requirements
@@ -209,7 +209,7 @@ Usage: #definition
 * format[1] = #json
 * rest
   * mode = #server
-  * documentation = "Minimal requirements for a server to fulfill the 'Serve Dental fitness' transaction (system role: MZ-DFB-1.0.0)."
+  * documentation = "Minimal requirements for a server to fulfill the 'Serve Dental Fitness' transaction (system role: MZ-DFB-1.0.0)."
   * resource[+]
     * type = #Observation
     * supportedProfile = "http://medmij.nl/fhir/StructureDefinition/mz-DentalFitness"
