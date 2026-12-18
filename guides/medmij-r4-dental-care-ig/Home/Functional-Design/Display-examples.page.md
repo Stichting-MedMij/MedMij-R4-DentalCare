@@ -5,7 +5,7 @@ topic: Weergavevoorbeelden
 # Weergavevoorbeelden
 
 ## Inleiding
-Dit zijn weergavevoorbeelden voor de gegevensdienst Mondzorg. De voorbeelden betreffen mock-ups die bedoeld zijn ter inspiratie. PGO’s kunnen deze voorbeelden naar eigen inzicht visueel vormgeven, zolang de gebruiksvriendelijkheid behouden blijft.
+Dit zijn weergavevoorbeelden voor de granulaire gegevensdiensten binnen Mondzorg. De voorbeelden betreffen mock-ups die bedoeld zijn ter inspiratie. PGO’s kunnen deze voorbeelden naar eigen inzicht visueel vormgeven, zolang de gebruiksvriendelijkheid behouden blijft.
 
 ## Doel
 De weergavevoorbeelden hebben als doel om duidelijke handvatten te bieden voor een patiëntvriendelijke en begrijpelijke weergave van mondzorggegevens in PGO's. Deze voorbeelden ondersteunen ontwikkelaars en zorgverleners bij het:
