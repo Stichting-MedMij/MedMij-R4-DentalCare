@@ -24,6 +24,23 @@ The Logical Model is included below.
 
 {{page:resource-lm-view-tree, canonical:http://medmij.nl/fhir/StructureDefinition/mz-lm-Procedure}}
 
+### <a name="SpecificDisplayGuidance"></a> Specific display guidance
+#### <a name="PatientFriendlyTerms"></a> Patient-friendly terms
+The following table lists patient-friendly terms (in Dutch) that can be used as labels for the concepts in the functional model.
+
+| Concept id | Logical element | Patient-friendly term |
+| --- | --- | --- |
+| mz-dataelement-26 | Procedure | Verrichting |
+| medmij-core-dataelement-117 | HealthcareProvider | Zorgorganisatie |
+| medmij-core-dataelement-121 | StartDateTime | Startdatum <br/> Startdatum verrichting <br/> Startdatum en -tijd |
+| medmij-core-dataelement-122 | EndDateTime | Einddatum <br/> Einddatum verrichting <br/> Einddatum en -tijd |
+| mz-dataelement-29 | ProcedureType | Naam verrichting <br/> Verrichting |
+| mz-dataelement-30 | ProcedureMethod | Manier verrichting <br/> Manier |
+| mz-dataelement-31 | ProcedureAnatomicalLocation | Lichaamsdeel |
+| mz-dataelement-34 | Indication | Reden verrichting |
+| mz-dataelement-46 | Location | Locatie |
+| mz-dataelement-47 | Performer | Zorgverlener |
+
 ## Technical specification
 | | |
 | --- | --- |

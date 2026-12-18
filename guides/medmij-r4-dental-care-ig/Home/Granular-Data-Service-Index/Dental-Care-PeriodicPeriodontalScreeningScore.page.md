@@ -24,6 +24,26 @@ The Logical Model is included below.
 
 {{page:resource-lm-view-tree, canonical:http://medmij.nl/fhir/StructureDefinition/mz-lm-PeriodicPeriodontalScreeningScore}}
 
+### <a name="SpecificDisplayGuidance"></a> Specific display guidance
+#### <a name="PatientFriendlyTerms"></a> Patient-friendly terms
+The following table lists patient-friendly terms (in Dutch) that can be used as labels for the concepts in the functional model.
+
+| Concept id | Logical element | Patient-friendly term |
+| --- | --- | --- |
+| mz-dataelement-21 | PeriodicPeriodontalScreeningScore | Controle tandvlees |
+| medmij-core-dataelement-117 | HealthcareProvider | Zorgorganisatie |
+| medmij-core-dataelement-119 | EffectiveDateTime | Datum <br/> Datum en tijd |
+| mz-dataelement-23 | PeriodicPeriodontalScreeningScoreValue | Controle tandvlees |
+| mz-dataelement-24 | Performer | Zorgverlener |
+| mz-dataelement-25 | Comment | Toelichting <br/> Uitleg |
+
+#### <a name="PatientFriendlyExplanations"></a> Patient-friendly explanations
+The following table lists patient-friendly explanations (in Dutch) that can be used to give more guidance on the meaning of the concepts in the functional model.
+
+| Concept id | Logical element | Patient-friendly explanation |
+| --- | --- | --- |
+| mz-dataelement-21 | PeriodicPeriodontalScreeningScore | De tandarts of mondhygiënist controleert de diepte van de tandvleespockets minimaal jaarlijks en noteert de PPS-score. Deze score geeft globaal de noodzaak tot vervolgstappen aan. Het gebit wordt hierbij vaak verdeeld in 6 of 4 gebieden, elk gebied kan een cijfer krijgen variërend van 1 tot 3. PPS is een afkorting voor Periodiek Parodontaal Screenen. |
+
 ## Technical specification
 | | |
 | --- | --- |

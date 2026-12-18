@@ -53,40 +53,14 @@ Dit detailscherm krijgt een PGO-gebruiker te zien na het selecteren van een spec
 ### Mondzorggegevens per CIM
 Hieronder wordt voor alle CIM's relevant voor mondzorg een voorbeeld in tabelvorm weergegeven. De zorgaanbieder in het overzichtsscherm en detailscherm is alleen nodig voor scenario 1. Deze is niet nodig voor scenario 2.
 
-#### Contact
-
-<u>Overzichtsscherm</u>
-
-| Type contact | Begindatum | Begintijd | Zorgverlener | Zorgorganisatie |
-| --- | --- | --- | --- | --- |
-| Second opinion | 01-01-2024 | 09:00 | A.B. Janssen <br/> Tandarts | Tendens |
-| Tandarts Periodiek Preventief Onderzoek | 01-12-2023 | 11:00 | A.B. Janssen <br/> Tandarts | Tendens |
-
-<u>Detailscherm</u>
-
-| Geselecteerde regel: Second opinion | |
-| --- | --- |
-| Type contact | Second opinion |
-| Begindatum | 01-01-2024 |
-| Begintijd | 09:00 |
-| Einddatum | 01-01-2024 |
-| Eindtijd | 10:00 |
-| Reden contact | Bloedend tandvlees |
-| Toelichting reden contact | Extra controle vanwege bloedend tandvlees |
-| Zorgverlener | A.B. Janssen <br/> Tandarts |
-| Zorgorganisatie | Tendens |
-| Locatie | Praktijk Amsterdam |
-
-<br/>
-
 #### ASA-score
 
 <u>Overzichtsscherm</u>
 
 | Score gezondheid (ASA) | Datum | Zorgverlener | Uitleg | Zorgorganisatie |
 | --- | --- | --- | --- | --- |
-| ASA-score 1: Gezond | 01-01-2024 | A.B. Janssen <br/> Tandarts | Hier komt een tekst te staan die extra uitleg geeft. | Tendens |
-| ASA-score 2: Lichte ziekte, zonder beperkingen in het dagelijks leven | 01-12-2023 | A.B. Janssen <br/> Tandarts | Hier komt een tekst te staan die extra uitleg geeft. | Tendens |
+| ASA-score 1: Gezond | 01-01-2024 | A.B. Janssen <br/> Tandarts | | Tendens |
+| ASA-score 2: Lichte ziekte, zonder beperkingen in het dagelijks leven | 01-12-2023 | A.B. Janssen <br/> Tandarts | Allergisch voor hooikoorts, rookt 12 sigaretten per dag, gebruikt medicatie Cetirizine | Tendens |
 
 <u>Detailscherm</u>
 
@@ -94,9 +68,33 @@ Hieronder wordt voor alle CIM's relevant voor mondzorg een voorbeeld in tabelvor
 | --- | --- |
 | Score gezondheid (ASA) | ASA-score 1: Gezond |
 | Datum | 01-01-2024 |
-| Uitleg | Hier komt een tekst te staan die extra uitleg geeft. |
+| Uitleg | |
 | Zorgverlener | A.B. Janssen <br/> Tandarts |
 | Zorgorganisatie | Tendens |
+
+<br/>
+
+#### Contact
+
+<u>Overzichtsscherm</u>
+
+| Type contact | Begindatum | Zorgverlener | Zorgorganisatie |
+| --- | --- | --- | --- |
+| Second opinion | 01-01-2024 09:00 | A.B. Janssen <br/> Tandarts | Tendens |
+| Tandarts Periodiek Preventief Onderzoek | 01-12-2023 11:00 | A.B. Janssen <br/> Tandarts | Tendens |
+
+<u>Detailscherm</u>
+
+| Geselecteerde regel: Second opinion | |
+| --- | --- |
+| Type contact | Second opinion |
+| Begindatum | 01-01-2024 09:00 |
+| Einddatum | 01-01-2024 10:00 |
+| Reden contact | Bloedend tandvlees |
+| Toelichting reden contact | Extra controle vanwege bloedend tandvlees |
+| Zorgverlener | A.B. Janssen <br/> Tandarts |
+| Zorgorganisatie | Tendens |
+| Locatie | Praktijk Amsterdam |
 
 <br/>
 
@@ -117,21 +115,11 @@ Hieronder wordt voor alle CIM's relevant voor mondzorg een voorbeeld in tabelvor
 | Naam bank | ING Bank |
 | Code bank | INGBNL2A |
 | Rekeningnummer | NL91INGB0417164300 |
-| Naam verzekeraar | |
-| Begindatum | |
-| Einddatum | |
-| Soort verzekering | |
-| Identificatienummer | |
-| Nummer verzekerde | |
 
 <u>Detailscherm</u>
 
 | Geselecteerde regel: Zorgkantoor Groningen | |
 | --- | --- |
-| Naam betaler | |
-| Naam bank | |
-| Code bank | |
-| Rekeningnummer | |
 | Naam verzekeraar | Zorgkantoor Groningen |
 | Begindatum | 01-01-2025 |
 | Einddatum | 31-12-2025 |
@@ -181,16 +169,16 @@ Hieronder wordt voor alle CIM's relevant voor mondzorg een voorbeeld in tabelvor
 
 | Risico op gaatjes | Datum | Zorgverlener | Uitleg | Zorgorganisatie |
 | --- | --- | --- | --- | --- |
-| Laag | 01-01-2024 | A.B. Janssen <br/> Tandarts | Hier komt een tekst te staan die extra uitleg geeft. | Tendens |
-| Verlaagd | 01-12-2023 | A.B. Janssen <br/> Tandarts | Hier komt een tekst te staan die extra uitleg geeft. | Tendens |
+| Verhoogd | 01-01-2024 | A.B. Janssen <br/> Tandarts | Advies: frequentie van suikerhoudende tussendoortjes beperken. | Tendens |
+| Verlaagd | 01-12-2023 | A.B. Janssen <br/> Tandarts | | Tendens |
 
 <u>Detailscherm</u>
 
-| Geselecteerde regel: Laag | |
+| Geselecteerde regel: Verhoogd | |
 | --- | --- |
-| Risico op gaatjes | Laag |
+| Risico op gaatjes | Verhoogd |
 | Datum | 01-01-2024 |
-| Uitleg | Hier komt een tekst te staan die extra uitleg geeft. |
+| Uitleg | Advies: frequentie van suikerhoudende tussendoortjes beperken. |
 | Zorgverlener | A.B. Janssen <br/> Tandarts |
 | Zorgorganisatie | Tendens |
 
@@ -202,15 +190,15 @@ Hieronder wordt voor alle CIM's relevant voor mondzorg een voorbeeld in tabelvor
 
 | Dental Fitness-score | Datum | Zorgverlener | Uitleg | Zorgorganisatie |
 | --- | --- | --- | --- | --- |
-| Klasse 1: vereist geen tandheelkundige behandeling / laag risico voor tandheelkundige noodgevallen | 01-01-2024 | A.B. Janssen <br/> Tandarts | Hier komt een tekst te staan die extra uitleg geeft. | Tendens |
+| Klasse 3: huidige tandheelkundige behandeling om een tandheelkundige aandoening te corrigeren die waarschijnlijk binnen 12 maanden een tandheelkundige noodsituatie kan veroorzaken | 01-01-2024 | A.B. Janssen <br/> Tandarts | Actieve cariës en slechte mondhygiëne met aanhoudende klachten; onbehandeld waarschijnlijk noodgeval binnen 12 maanden. | Tendens |
 
 <u>Detailscherm</u>
 
-| Geselecteerde regel: Klasse 1: vereist geen tandheelkundige behandeling / laag risico voor tandheelkundige noodgevallen | |
+| Geselecteerde regel: Klasse 3: huidige tandheelkundige behandeling om een tandheelkundige aandoening te corrigeren die waarschijnlijk binnen 12 maanden een tandheelkundige noodsituatie kan veroorzaken | |
 | --- | --- |
-| Dental Fitness-score | Klasse 1: vereist geen tandheelkundige behandeling / laag risico voor tandheelkundige noodgevallen |
+| Dental Fitness-score | Klasse 3: huidige tandheelkundige behandeling om een tandheelkundige aandoening te corrigeren die waarschijnlijk binnen 12 maanden een tandheelkundige noodsituatie kan veroorzaken |
 | Datum | 01-01-2024 |
-| Uitleg | Hier komt een tekst te staan die extra uitleg geeft. |
+| Uitleg | Actieve cariës en slechte mondhygiëne met aanhoudende klachten; onbehandeld waarschijnlijk noodgeval binnen 12 maanden. |
 | Zorgverlener | A.B. Janssen <br/> Tandarts |
 | Zorgorganisatie | Tendens |
 
@@ -222,8 +210,8 @@ Hieronder wordt voor alle CIM's relevant voor mondzorg een voorbeeld in tabelvor
 
 | Mondhygiëne | Datum | Zorgverlener | Uitleg | Zorgorganisatie |
 | --- | --- | --- | --- | --- |
-| Slecht | 01-01-2024 | A.B. Janssen <br/> Tandarts | Hier komt een tekst te staan die extra uitleg geeft. | Tendens |
-| Zeer slecht | 01-12-2023 | A.B. Janssen <br/> Tandarts | Hier komt een tekst te staan die extra uitleg geeft. | Tendens |
+| Slecht | 01-01-2024 | A.B. Janssen <br/> Tandarts | Tandsteen deels gereduceerd na instructie; plaque buccaal nog aanwezig. | Tendens |
+| Zeer slecht | 01-12-2023 | A.B. Janssen <br/> Tandarts | Veel tandsteen aanwezig | Tendens |
 
 <u>Detailscherm</u>
 
@@ -231,7 +219,7 @@ Hieronder wordt voor alle CIM's relevant voor mondzorg een voorbeeld in tabelvor
 | --- | --- |
 | Mondhygiëne | Slecht |
 | Datum | 01-01-2024 |
-| Uitleg | Hier komt een tekst te staan die extra uitleg geeft. |
+| Uitleg | Tandsteen deels gereduceerd na instructie; plaque buccaal nog aanwezig. |
 | Zorgverlener | A.B. Janssen <br/> Tandarts |
 | Zorgorganisatie | Tendens |
 
@@ -241,31 +229,31 @@ Hieronder wordt voor alle CIM's relevant voor mondzorg een voorbeeld in tabelvor
 
 <u>Overzichtsscherm</u>
 
-| Parafunctionele activiteit | Datum | Zorgverlener | Uitleg | Zorgorganisatie |
+| Schadelijke gewoonte met tanden | Datum | Zorgverlener | Uitleg | Zorgorganisatie |
 | --- | --- | --- | --- | --- |
-| Overmatig knarsen bij stress | 01-01-2024 | A.B. Janssen <br/> Tandarts | Hier komt een tekst te staan die extra uitleg geeft. | Tendens |
-| Erosie door het drinken van vruchtensap | 01-12-2023 | A.B. Janssen <br/> Tandarts | Hier komt een tekst te staan die extra uitleg geeft. | Tendens |
+| Overmatig knarsen bij stress | 01-01-2024 | A.B. Janssen <br/> Tandarts | | Tendens |
+| Erosie door het drinken van vruchtensap | 01-12-2023 | A.B. Janssen <br/> Tandarts | Erosie in vergevorderd stadium | Tendens |
 
 <u>Detailscherm</u>
 
 | Geselecteerde regel: Overmatig knarsen bij stress | |
 | --- | --- |
-| Parafunctionele activiteit | Overmatig knarsen bij stress |
+| Schadelijke gewoonte met tanden | Overmatig knarsen bij stress |
 | Datum | 01-01-2024 |
-| Uitleg | Hier komt een tekst te staan die extra uitleg geeft. |
+| Uitleg | |
 | Zorgverlener | A.B. Janssen <br/> Tandarts |
 | Zorgorganisatie | Tendens |
 
 <br/>
 
-#### Periodieke Parodontale Screening-score (PPS-score)
+#### Periodieke Parodontale Screening-score
 
 <u>Overzichtsscherm</u>
 
 | Controle tandvlees | Datum | Zorgverlener | Uitleg | Zorgorganisatie |
 | --- | --- | --- | --- | --- |
-| Pockets 0–3 millimeter = in orde | 01-01-2024 | A.B. Janssen <br/> Tandarts | Hier komt een tekst te staan die extra uitleg geeft. | Tendens |
-| Pockets 4–5 millimeter = mogelijk in orde | 01-12-2023 | A.B. Janssen <br/> Tandarts | Hier komt een tekst te staan die extra uitleg geeft. | Tendens |
+| Pockets 0–3 millimeter = in orde | 01-01-2024 | A.B. Janssen <br/> Tandarts | Geen parodontale vervolgbehandeling; wel gingivitis bij slechte mondhygiëne | Tendens |
+| Pockets 4–5 millimeter = mogelijk in orde | 01-12-2023 | A.B. Janssen <br/> Tandarts | Paro-preventietraject | Tendens |
 
 <u>Detailscherm</u>
 
@@ -273,7 +261,7 @@ Hieronder wordt voor alle CIM's relevant voor mondzorg een voorbeeld in tabelvor
 | --- | --- |
 | Controle tandvlees | Pockets 0–3 millimeter = in orde |
 | Datum | 01-01-2024 |
-| Uitleg | Hier komt een tekst te staan die extra uitleg geeft. |
+| Uitleg | Geen parodontale vervolgbehandeling; wel gingivitis bij slechte mondhygiëne |
 | Zorgverlener | A.B. Janssen <br/> Tandarts |
 | Zorgorganisatie | Tendens |
 
@@ -285,17 +273,19 @@ Hieronder wordt voor alle CIM's relevant voor mondzorg een voorbeeld in tabelvor
 
 | Naam verrichting | Startdatum verrichting | Zorgverlener | Zorgorganisatie |
 | --- | --- | --- | --- |
-| H42 Wortelpuntoperatie, per tandwortel, zonder afsluiting | 01-01-2024 | A.B. Janssen <br/> Tandarts | Tendens |
-| R67 Plaatsen opbouw ten behoeve van implantaatkroon | 01-12-2023 | A.B. Janssen <br/> Tandarts | Tendens |
+| Wortelpuntoperatie, per tandwortel, zonder afsluiting | 01-01-2024 | A.B. Janssen <br/> Tandarts | Tendens |
+| Plaatsen opbouw ten behoeve van implantaatkroon | 01-12-2023 | A.B. Janssen <br/> Tandarts | Tendens |
 
 <u>Detailscherm</u>
 
-| Geselecteerde regel: H42 Wortelpuntoperatie, per tandwortel, zonder afsluiting | |
+| Geselecteerde regel: Wortelpuntoperatie, per tandwortel, zonder afsluiting | |
 | --- | --- |
-| Naam verrichting | H42 Wortelpuntoperatie, per tandwortel, zonder afsluiting |
+| Naam verrichting | Wortelpuntoperatie, per tandwortel, zonder afsluiting |
 | Startdatum verrichting | 01-01-2024 |
 | Einddatum verrichting | 01-01-2024 |
 | Manier verrichting | Vrijmaken |
+| Lichaamsdeel | Tand en/of kies |
+| Reden verrichting | Gaatje in je tand of kies |
 | Zorgverlener | A.B. Janssen <br/> Tandarts |
 | Zorgorganisatie | Tendens |
 | Locatie | Praktijk Amsterdam |
