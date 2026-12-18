@@ -102,10 +102,10 @@ Hieronder wordt voor alle CIM's relevant voor mondzorg een voorbeeld in tabelvor
 
 <u>Overzichtsscherm</u>
 
-| Naam betaler/verzekeraar |
-| --- | --- |
-| Zorgkantoor Groningen |
-| J.L. Teunissen |
+| Naam betaler/verzekeraar | Begindatum | Einddatum |
+| --- | --- | --- |
+| Zorgkantoor Groningen | 01-01-2025 | 31-12-2025 |
+| J.L. Teunissen | | |
 
 <u>Detailscherm</u>
 
