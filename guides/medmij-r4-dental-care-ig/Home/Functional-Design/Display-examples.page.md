@@ -14,6 +14,8 @@ De weergavevoorbeelden hebben als doel om duidelijke handvatten te bieden voor e
 
 Naast de weergavevoorbeelden is ook een {{pagelink: Weergaverichtlijn, text: weergaverichtlijn}} opgesteld. De weergaverichtlijn beschrijft adviezen waaraan bij voorkeur wordt voldaan om deze gegevensdienst correct te ondersteunen en de weergavevoorbeelden bestaan daaropvolgend uit visuele en UX-uitwerkingen die aangeven hoe de functionaliteit patiëntvriendelijk kan worden gepresenteerd.
 
+Merk op dat in de specificaties van de granulaire gegevensdiensten patiëntvriendelijke termen en toelichtingen zijn opgenomen die gebruikt kunnen worden bij de visuele weergave van de mondzorggegevens in PGO's.
+
 ## Weergave in PGO
 Nadat de gebruiker beschikbare mondzorggegevens heeft opgehaald bij één of meerdere zorgaanbieders, kan de gebruiker vanuit het hoofdmenu navigeren naar de overzichtsschermen waar deze gegevens kunnen worden bekeken.
 
@@ -52,6 +54,10 @@ Dit detailscherm krijgt een PGO-gebruiker te zien na het selecteren van een spec
 
 ### Mondzorggegevens per CIM
 Hieronder wordt voor alle CIM's relevant voor mondzorg een voorbeeld in tabelvorm weergegeven. De zorgaanbieder in het overzichtsscherm en detailscherm is alleen nodig voor scenario 1. Deze is niet nodig voor scenario 2.
+
+In onderstaande voorbeelden wordt (zoveel mogelijk) gebruikgemaakt van de patiëntvriendelijke termen en toelichtingen die zijn opgenomen als weergaveadviezen in de betreffende granulaire gegevensdiensten.
+
+<br/>
 
 #### ASA-score
 

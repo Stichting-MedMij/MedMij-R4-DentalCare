@@ -7,9 +7,12 @@ topic: Weergaverichtlijn
 ## Inleiding
 Deze weergaverichtlijn is opgesteld voor de PGO's in het kader van gegevensdienst Mondzorg. Deze beschrijft adviezen waaraan bij voorkeur wordt voldaan om deze gegevensdienst correct te ondersteunen. Het streven is om deze richtlijn in de toekomst als blauwdruk te gebruiken voor een set functionele eisen waaraan een PGO altijd moet voldoen om gekwalificeerd te worden voor de gegevensdienst.
 
-Naast de weergaverichtlijn zijn ter ondersteuning ook {{pagelink: Weergavevoorbeelden, text: weergavevoorbeelden}} opgesteld. De weergavevoorbeelden bestaan uit visuele richtlijnen en UX-voorbeelden die aangeven hoe de functionaliteit patiëntvriendelijk kan worden gepresenteerd.
+Naast de weergaverichtlijn zijn ter ondersteuning ook {{pagelink: Weergavevoorbeelden, text: weergavevoorbeelden}} opgesteld. De weergavevoorbeelden bestaan uit visuele richtlijnen en UX-uitwerkingen die aangeven hoe de functionaliteit patiëntvriendelijk kan worden gepresenteerd.
 
-In deze weergaverichtlijn wordt de term _instantie_ of _instantie van een CIM_ gebruikt. Hiermee wordt één ingevulde set van gegevens bedoeld die is opgebouwd volgens het model van de CIM, zoals een enkele bloeddrukmeting van een persoon op een bepaald moment. Bij granulaire gegevensuitwisseling worden dus één of meerdere instanties van een CIM uitgewisseld, en niet de CIM zelf.
+In deze weergaverichtlijn worden een aantal termen gebruikt die extra uitleg behoeven:
+- Met de term _instantie_ of _instantie van een CIM_ wordt één ingevulde set van gegevens bedoeld die is opgebouwd volgens het model van de CIM, zoals een enkele bloeddrukmeting van een persoon op een bepaald moment. Bij granulaire gegevensuitwisseling worden dus één of meerdere instanties van een CIM uitgewisseld, en niet de CIM zelf.
+- De _medisch relevante datum_ van een instantie van een CIM verwijst naar de tijd waarop (of periode waarin) de gebeurtenis waar de gegevens van de instantie betrekking op hebben, plaatsvond. Als een CIM voortbouwt op het [Base Logical Model](https://simplifier.net/guide/medmij-r4-core-ig/Home/Artifact-Index/Logical-Models?version=1.3.0#MedMijCoreLmBase), dan bevat het concept Tijdsindicatie (medmij-core-dataelement-118) in principe altijd de medisch relevante tijd (medmij-core-dataelement-119) of periode (medmij-core-dataelement-120), tenzij anders aangegeven. Bij CIM's die zijn gebaseerd op een zib, niet gebruikmaken van het Base Logical Model, of wel gebruikmaken van het Base Logical Model maar niet van het concept Tijdsindicatie, wordt in de bijbehorende granulaire gegevensdienst aangegeven welk concept de medisch relevante datum representeert. Het kan echter voorkomen dat er geen medisch relevante datum is gespecificeerd, omdat deze eenvoudigweg niet bestaat (bijvoorbeeld voor de CIM Patient).
+- Als gegevens _patiëntvriendelijk_ getoond moeten worden, betekent dit dat er gebruik wordt gemaakt van de patiëntvriendelijke termen en toelichtingen die zijn opgenomen als weergaveadviezen in de betreffende granulaire gegevensdiensten, of equivalente termen en toelichtingen.
 
 ## Richtlijnen voor PGO
 | ID | Als (rol) | Wil ik (functie) | Zodat ik (doel) |
@@ -18,7 +21,7 @@ In deze weergaverichtlijn wordt de term _instantie_ of _instantie van een CIM_ g
 
 | Acceptatiecriteria | Beschrijving |
 | --- | --- |
-| 1. | Alle beschikbaar gestelde instanties van een CIM worden in het bijbehorende overzichtsscherm automatisch gesorteerd op de medisch relevante datum (Tijdsindicatie, medmij-core-dataelement-118, of een equivalent concept wanneer de CIM een zib is), van meest recent naar minst recent (indien beschikbaar). |
+| 1. | Alle beschikbaar gestelde instanties van een CIM worden in het bijbehorende overzichtsscherm automatisch gesorteerd op de medisch relevante datum (indien beschikbaar), van meest recent naar minst recent. |
 | 2. | De sortering kan handmatig worden gewijzigd. |
 | 3. | De sortering blijft behouden bij filteracties door de gebruiker. |
 | 4. | De medisch relevante datum wordt zichtbaar getoond bij iedere instantie. |
@@ -31,7 +34,7 @@ In deze weergaverichtlijn wordt de term _instantie_ of _instantie van een CIM_ g
 
 | Acceptatiecriteria | Beschrijving |
 | --- | --- |
-| 1. | De gebruiker kan een datumfilter instellen in het overzichtsscherm van een CIM (bijvoorbeeld via datumselectie, periode of jaar). Dit datumfilter werkt op de medisch relevante datum (Tijdsindicatie, medmij-core-dataelement-118, of een equivalent concept wanneer de CIM een zib is). |
+| 1. | De gebruiker kan een datumfilter instellen in het overzichtsscherm van een CIM (bijvoorbeeld via datumselectie, periode of jaar). Dit datumfilter werkt op de medisch relevante datum. |
 | 2. | Voor de overige datavelden in het overzichtsscherm is het mogelijk om te filteren op één of meerdere waarden. Datavelden die leiden tot een te lange lijst van filterwaarden vormen een uitzondering. |
 | 3. | Er is standaard geen filter actief; alle instanties worden getoond tot de gebruiker zelf filtert. |
 | 4. | Na toepassing van een filter wordt het overzicht direct bijgewerkt zonder paginaverversing. |
@@ -62,11 +65,19 @@ In deze weergaverichtlijn wordt de term _instantie_ of _instantie van een CIM_ g
 
 | ID | Als (rol) | Wil ik (functie) | Zodat ik (doel) |
 | --- | --- | --- | --- |
-| 5 | Zorggebruiker | Beschikbaar gestelde gegevens op een patiëntvriendelijke manier kunnen inzien | De gegevens op een juiste manier kan interpreteren |
+| 5 | Zorggebruiker | Alle beschikbaar gestelde gegevens in de PGO kunnen inzien | Geen beschikbare informatie mis |
+
+| Acceptatiecriteria | Beschrijving |
+| --- | --- |
+| 1. | In het detailscherm van een instantie worden alle beschikbaar gestelde gegevens getoond die corresponderen met concepten in de onderliggende CIM. |
+
+| ID | Als (rol) | Wil ik (functie) | Zodat ik (doel) |
+| --- | --- | --- | --- |
+| 6 | Zorggebruiker | Beschikbaar gestelde gegevens op een patiëntvriendelijke manier kunnen inzien | De gegevens op een juiste manier kan interpreteren |
 
 | Acceptatiecriteria | Beschrijving |
 | --- | --- |
 | 1. | De datavelden in het overzichtsscherm en detailscherm zijn begrijpelijk en gebruiksvriendelijk geformuleerd. |
-| 2. | In verband met beperkte schermruimte op mobiele apparaten mogen de labelnamen van de datavelden in het overzichtsscherm worden weggelaten. |
-| 3. | Voor de CIM ASAScore is het verplicht om patiëntvriendelijke toelichting bij elke score te tonen, namelijk de toelichting die is opgenomen in de granulaire gegevensdienst als onderdeel van de [specifieke weergaverichtlijnen](https://simplifier.net/guide/medmij-r4-core-ig/Home/Granular-Data-Service-Index/MedMij-Core-ASAScore?version=1.4.0#SpecificDisplayGuidance), of equivalente toelichting. |
-| 4. | Voor de CIM DentalFitness is het verplicht om patiëntvriendelijke toelichting bij elke klasse te tonen, namelijk de toelichting die is opgenomen in de {{pagelink: TerminologyIndex, text: DentalFitness ValueSet, anchor: ValueSetDentalFitness}}, of equivalente toelichting. |
+| 2. | In verband met beperkte schermruimte mogen de labelnamen van de datavelden in het overzichtsscherm op mobiele apparaten worden weggelaten. |
+| 3. | Voor de CIM ASAScore is het verplicht om patiëntvriendelijke toelichting bij elke score te tonen, namelijk de toelichting die is opgenomen in de granulaire gegevensdienst als onderdeel van de [specifieke weergaverichtlijnen](https://simplifier.net/guide/medmij-r4-core-ig/Home/Granular-Data-Service-Index/MedMij-Core-ASAScore?version=1.4.0#PatientFriendlyExplanations), of equivalente toelichting. |
+| 4. | Voor de CIM DentalFitness is het verplicht om patiëntvriendelijke toelichting bij elke klasse te tonen, namelijk de toelichting die is opgenomen in de granulaire gegevensdienst als onderdeel van de {{pagelink: DentalFitness, text: specifieke weergaverichtlijnen, anchor: PatientFriendlyExplanations}}, of equivalente toelichting. |
