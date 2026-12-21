@@ -31,11 +31,9 @@ The following table lists patient-friendly terms (in Dutch) that can be used as 
 | Concept id | Logical element | Patient-friendly term |
 | --- | --- | --- |
 | mz-dataelement-1 | CariesRisk | Risico op gaatjes |
-| medmij-core-dataelement-117 | HealthcareProvider | Zorgorganisatie |
-| medmij-core-dataelement-119 | EffectiveDateTime | Datum <br/> Datum en tijd |
+| medmij-core-dataelement-119 | EffectiveDateTime | Datum en tijd |
 | mz-dataelement-3 | CariesRiskValue | Risico op gaatjes |
 | mz-dataelement-4 | Performer | Zorgverlener |
-| mz-dataelement-5 | Comment | Toelichting <br/> Uitleg |
 
 #### <a name="PatientFriendlyExplanations"></a> Patient-friendly explanations
 The following table lists patient-friendly explanations (in Dutch) that can be used to give more guidance on the meaning of the concepts in the functional model.
