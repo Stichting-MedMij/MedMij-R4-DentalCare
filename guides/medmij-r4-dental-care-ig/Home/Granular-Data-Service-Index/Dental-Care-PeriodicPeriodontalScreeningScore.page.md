@@ -30,9 +30,9 @@ The following table lists patient-friendly terms (in Dutch) that can be used as 
 
 | Concept id | Logical element | Patient-friendly term |
 | --- | --- | --- |
-| mz-dataelement-21 | PeriodicPeriodontalScreeningScore | Controle tandvlees |
+| mz-dataelement-21 | PeriodicPeriodontalScreeningScore | PPS-score |
 | medmij-core-dataelement-119 | EffectiveDateTime | Datum en tijd |
-| mz-dataelement-23 | PeriodicPeriodontalScreeningScoreValue | Controle tandvlees |
+| mz-dataelement-23 | PeriodicPeriodontalScreeningScoreValue | PPS-score |
 | mz-dataelement-24 | Performer | Zorgverlener |
 
 #### <a name="PatientFriendlyExplanations"></a> Patient-friendly explanations
