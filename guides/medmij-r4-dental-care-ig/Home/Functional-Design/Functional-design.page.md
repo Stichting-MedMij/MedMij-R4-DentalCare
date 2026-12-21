@@ -106,7 +106,7 @@ De onderstaande tabel geeft een overzicht van alle granulaire gegevensdiensten d
 | 89 | {{pagelink: DentalFitness, text: Verzamelen Mondzorg - Dental Fitness}} | 1.0.0 |
 | 90 | {{pagelink: OralHygiene, text: Verzamelen Mondzorg - Mondhygiëne}} | 1.0.0
 | 91 | {{pagelink: ParafunctionalActivity, text: Verzamelen Mondzorg - Parafunctionele activiteit}} | 1.0.0 |
-| 92 | {{pagelink: PeriodicPeriodontalScreeningScore, text: Verzamelen Mondzorg - Periodieke Parodontale Screening-score}} | 1.0.0 |
+| 900000108 | {{pagelink: PeriodicPeriodontalScreeningScore, text: Verzamelen Mondzorg - Periodieke Parodontale Screening-score}} | 1.0.0-rc.3 |
 | 93 | {{pagelink: Procedure, text: Verzamelen Mondzorg - Verrichting}} | 1.0.0 |
 
 **Tabel 2: Granulaire gegevensdiensten relevant voor Mondzorg**
