@@ -63,7 +63,7 @@ In onderstaande voorbeelden wordt (zoveel mogelijk) gebruikgemaakt van de patië
 
 <u>Overzichtsscherm</u>
 
-| Score gezondheid (ASA) | Datum | Zorgverlener | Uitleg | Zorgorganisatie |
+| ASA-score | Datum en tijd | Zorgverlener | Toelichting | Zorgaanbieder |
 | --- | --- | --- | --- | --- |
 | ASA-score 1: Gezond | 01-01-2024 | A.B. Janssen <br/> Tandarts | | Tendens |
 | ASA-score 2: Lichte ziekte, zonder beperkingen in het dagelijks leven | 01-12-2023 | A.B. Janssen <br/> Tandarts | Allergisch voor hooikoorts, rookt 12 sigaretten per dag, gebruikt medicatie Cetirizine | Tendens |
@@ -72,11 +72,11 @@ In onderstaande voorbeelden wordt (zoveel mogelijk) gebruikgemaakt van de patië
 
 | Geselecteerde regel: ASA-score 1: Gezond | |
 | --- | --- |
-| Score gezondheid (ASA) | ASA-score 1: Gezond |
-| Datum | 01-01-2024 |
-| Uitleg | |
+| ASA-score | ASA-score 1: Gezond |
+| Datum en tijd | 01-01-2024 |
+| Toelichting | |
 | Zorgverlener | A.B. Janssen <br/> Tandarts |
-| Zorgorganisatie | Tendens |
+| Zorgaanbieder | Tendens |
 
 <br/>
 
@@ -84,7 +84,7 @@ In onderstaande voorbeelden wordt (zoveel mogelijk) gebruikgemaakt van de patië
 
 <u>Overzichtsscherm</u>
 
-| Type contact | Begindatum | Zorgverlener | Zorgorganisatie |
+| Type contact | Begindatum en -tijd | Zorgverlener | Zorgaanbieder |
 | --- | --- | --- | --- |
 | Second opinion | 01-01-2024 09:00 | A.B. Janssen <br/> Tandarts | Tendens |
 | Tandarts Periodiek Preventief Onderzoek | 01-12-2023 11:00 | A.B. Janssen <br/> Tandarts | Tendens |
@@ -94,12 +94,12 @@ In onderstaande voorbeelden wordt (zoveel mogelijk) gebruikgemaakt van de patië
 | Geselecteerde regel: Second opinion | |
 | --- | --- |
 | Type contact | Second opinion |
-| Begindatum | 01-01-2024 09:00 |
-| Einddatum | 01-01-2024 10:00 |
+| Begindatum en -tijd | 01-01-2024 09:00 |
+| Einddatum en -tijd | 01-01-2024 10:00 |
 | Reden contact | Bloedend tandvlees |
-| Toelichting reden contact | Extra controle vanwege bloedend tandvlees |
+| Toelichting | Extra controle vanwege bloedend tandvlees |
 | Zorgverlener | A.B. Janssen <br/> Tandarts |
-| Zorgorganisatie | Tendens |
+| Zorgaanbieder | Tendens |
 | Locatie | Praktijk Amsterdam |
 
 <br/>
@@ -108,7 +108,7 @@ In onderstaande voorbeelden wordt (zoveel mogelijk) gebruikgemaakt van de patië
 
 <u>Overzichtsscherm</u>
 
-| Naam betaler/verzekeraar | Begindatum | Einddatum |
+| Naam betaler/verzekeraar | Begindatum en -tijd | Einddatum en -tijd |
 | --- | --- | --- |
 | Zorgkantoor Groningen | 01-01-2025 | 31-12-2025 |
 | J.L. Teunissen | | |
@@ -127,8 +127,8 @@ In onderstaande voorbeelden wordt (zoveel mogelijk) gebruikgemaakt van de patië
 | Geselecteerde regel: Zorgkantoor Groningen | |
 | --- | --- |
 | Naam verzekeraar | Zorgkantoor Groningen |
-| Begindatum | 01-01-2025 |
-| Einddatum | 31-12-2025 |
+| Begindatum en -tijd | 01-01-2025 |
+| Einddatum en -tijd | 31-12-2025 |
 | Soort verzekering | Basis verzekering |
 | Identificatienummer | 3332 |
 | Nummer verzekerde | 2312312312 |
@@ -139,7 +139,7 @@ In onderstaande voorbeelden wordt (zoveel mogelijk) gebruikgemaakt van de patië
 
 <u>Overzichtsscherm</u>
 
-| Doel behandeling | Datum | Zorgorganisatie |
+| Doel behandeling | Datum en tijd | Zorgaanbieder |
 | --- | --- | --- |
 | Tandvleesontsteking behandelen | 04-04-2024 | Tendens |
 | Vullen gaatje rechterkies | 05-05-2025 | Tendens |
@@ -150,9 +150,9 @@ In onderstaande voorbeelden wordt (zoveel mogelijk) gebruikgemaakt van de patië
 | Geselecteerde regel: Tandvleesontsteking behandelen | |
 | --- | --- |
 | Doel behandeling | Tandvleesontsteking behandelen |
-| Datum | 04-04-2024 |
+| Datum en tijd | 04-04-2024 |
 | Prioriteit | Hoge prioriteit |
-| Zorgorganisatie | Tendens |
+| Zorgaanbieder | Tendens |
 
 <u>Detailscherm</u>
 
@@ -160,12 +160,12 @@ In onderstaande voorbeelden wordt (zoveel mogelijk) gebruikgemaakt van de patië
 | --- | --- |
 | Doel behandeling | Kan kauwen: zonder pijn |
 | Einddatum | 31-12-2024 |
-| Uitleg | Al enige tijd last van pijn bij het kauwen vanwege tanden die scheef op elkaar staan |
-| Hulpmiddel | Beugel voor de bovenboog |
-| Reden doel | slecht op elkaar passen van je tanden of kiezen |
-| Datum | 15-12-2024 |
+| Toelichting | Al enige tijd last van pijn bij het kauwen vanwege tanden die scheef op elkaar staan |
+| Medisch hulpmiddel | Beugel voor de bovenboog |
+| Probleem | slecht op elkaar passen van je tanden of kiezen |
+| Datum en tijd | 15-12-2024 |
 | Prioriteit | |
-| Zorgorganisatie | Tendens |
+| Zorgaanbieder | Tendens |
 
 <br/>
 
@@ -173,7 +173,7 @@ In onderstaande voorbeelden wordt (zoveel mogelijk) gebruikgemaakt van de patië
 
 <u>Overzichtsscherm</u>
 
-| Risico op gaatjes | Datum | Zorgverlener | Uitleg | Zorgorganisatie |
+| Risico op gaatjes | Datum en tijd | Zorgverlener | Toelichting | Zorgaanbieder |
 | --- | --- | --- | --- | --- |
 | Verhoogd | 01-01-2024 | A.B. Janssen <br/> Tandarts | Advies: frequentie van suikerhoudende tussendoortjes beperken. | Tendens |
 | Verlaagd | 01-12-2023 | A.B. Janssen <br/> Tandarts | | Tendens |
@@ -183,10 +183,10 @@ In onderstaande voorbeelden wordt (zoveel mogelijk) gebruikgemaakt van de patië
 | Geselecteerde regel: Verhoogd | |
 | --- | --- |
 | Risico op gaatjes | Verhoogd |
-| Datum | 01-01-2024 |
-| Uitleg | Advies: frequentie van suikerhoudende tussendoortjes beperken. |
+| Datum en tijd | 01-01-2024 |
+| Toelichting | Advies: frequentie van suikerhoudende tussendoortjes beperken. |
 | Zorgverlener | A.B. Janssen <br/> Tandarts |
-| Zorgorganisatie | Tendens |
+| Zorgaanbieder | Tendens |
 
 <br/>
 
@@ -194,7 +194,7 @@ In onderstaande voorbeelden wordt (zoveel mogelijk) gebruikgemaakt van de patië
 
 <u>Overzichtsscherm</u>
 
-| Dental Fitness-score | Datum | Zorgverlener | Uitleg | Zorgorganisatie |
+| Dental Fitness-score | Datum en tijd | Zorgverlener | Toelichting | Zorgaanbieder |
 | --- | --- | --- | --- | --- |
 | Klasse 3: huidige tandheelkundige behandeling om een tandheelkundige aandoening te corrigeren die waarschijnlijk binnen 12 maanden een tandheelkundige noodsituatie kan veroorzaken | 01-01-2024 | A.B. Janssen <br/> Tandarts | Actieve cariës en slechte mondhygiëne met aanhoudende klachten; onbehandeld waarschijnlijk noodgeval binnen 12 maanden. | Tendens |
 
@@ -203,10 +203,10 @@ In onderstaande voorbeelden wordt (zoveel mogelijk) gebruikgemaakt van de patië
 | Geselecteerde regel: Klasse 3: huidige tandheelkundige behandeling om een tandheelkundige aandoening te corrigeren die waarschijnlijk binnen 12 maanden een tandheelkundige noodsituatie kan veroorzaken | |
 | --- | --- |
 | Dental Fitness-score | Klasse 3: huidige tandheelkundige behandeling om een tandheelkundige aandoening te corrigeren die waarschijnlijk binnen 12 maanden een tandheelkundige noodsituatie kan veroorzaken |
-| Datum | 01-01-2024 |
-| Uitleg | Actieve cariës en slechte mondhygiëne met aanhoudende klachten; onbehandeld waarschijnlijk noodgeval binnen 12 maanden. |
+| Datum en tijd | 01-01-2024 |
+| Toelichting | Actieve cariës en slechte mondhygiëne met aanhoudende klachten; onbehandeld waarschijnlijk noodgeval binnen 12 maanden. |
 | Zorgverlener | A.B. Janssen <br/> Tandarts |
-| Zorgorganisatie | Tendens |
+| Zorgaanbieder | Tendens |
 
 <br/>
 
@@ -214,7 +214,7 @@ In onderstaande voorbeelden wordt (zoveel mogelijk) gebruikgemaakt van de patië
 
 <u>Overzichtsscherm</u>
 
-| Mondhygiëne | Datum | Zorgverlener | Uitleg | Zorgorganisatie |
+| Mondhygiëne | Datum en tijd | Zorgverlener | Toelichting | Zorgaanbieder |
 | --- | --- | --- | --- | --- |
 | Slecht | 01-01-2024 | A.B. Janssen <br/> Tandarts | Tandsteen deels gereduceerd na instructie; plaque buccaal nog aanwezig. | Tendens |
 | Zeer slecht | 01-12-2023 | A.B. Janssen <br/> Tandarts | Veel tandsteen aanwezig | Tendens |
@@ -224,10 +224,10 @@ In onderstaande voorbeelden wordt (zoveel mogelijk) gebruikgemaakt van de patië
 | Geselecteerde regel: Slecht | |
 | --- | --- |
 | Mondhygiëne | Slecht |
-| Datum | 01-01-2024 |
-| Uitleg | Tandsteen deels gereduceerd na instructie; plaque buccaal nog aanwezig. |
+| Datum en tijd | 01-01-2024 |
+| Toelichting | Tandsteen deels gereduceerd na instructie; plaque buccaal nog aanwezig. |
 | Zorgverlener | A.B. Janssen <br/> Tandarts |
-| Zorgorganisatie | Tendens |
+| Zorgaanbieder | Tendens |
 
 <br/>
 
@@ -235,7 +235,7 @@ In onderstaande voorbeelden wordt (zoveel mogelijk) gebruikgemaakt van de patië
 
 <u>Overzichtsscherm</u>
 
-| Schadelijke gewoonte met tanden | Datum | Zorgverlener | Uitleg | Zorgorganisatie |
+| Schadelijke gewoonte met tanden | Datum en tijd | Zorgverlener | Toelichting | Zorgaanbieder |
 | --- | --- | --- | --- | --- |
 | Overmatig knarsen bij stress | 01-01-2024 | A.B. Janssen <br/> Tandarts | | Tendens |
 | Erosie door het drinken van vruchtensap | 01-12-2023 | A.B. Janssen <br/> Tandarts | Erosie in vergevorderd stadium | Tendens |
@@ -245,10 +245,10 @@ In onderstaande voorbeelden wordt (zoveel mogelijk) gebruikgemaakt van de patië
 | Geselecteerde regel: Overmatig knarsen bij stress | |
 | --- | --- |
 | Schadelijke gewoonte met tanden | Overmatig knarsen bij stress |
-| Datum | 01-01-2024 |
-| Uitleg | |
+| Datum en tijd | 01-01-2024 |
+| Toelichting | |
 | Zorgverlener | A.B. Janssen <br/> Tandarts |
-| Zorgorganisatie | Tendens |
+| Zorgaanbieder | Tendens |
 
 <br/>
 
@@ -256,7 +256,7 @@ In onderstaande voorbeelden wordt (zoveel mogelijk) gebruikgemaakt van de patië
 
 <u>Overzichtsscherm</u>
 
-| Controle tandvlees | Datum | Zorgverlener | Uitleg | Zorgorganisatie |
+| PPS-score | Datum en tijd | Zorgverlener | Toelichting | Zorgaanbieder |
 | --- | --- | --- | --- | --- |
 | Pockets 0–3 millimeter = in orde | 01-01-2024 | A.B. Janssen <br/> Tandarts | Geen parodontale vervolgbehandeling; wel gingivitis bij slechte mondhygiëne | Tendens |
 | Pockets 4–5 millimeter = mogelijk in orde | 01-12-2023 | A.B. Janssen <br/> Tandarts | Paro-preventietraject | Tendens |
@@ -265,11 +265,11 @@ In onderstaande voorbeelden wordt (zoveel mogelijk) gebruikgemaakt van de patië
 
 | Geselecteerde regel: Pockets 0–3 millimeter = in orde | |
 | --- | --- |
-| Controle tandvlees | Pockets 0–3 millimeter = in orde |
-| Datum | 01-01-2024 |
-| Uitleg | Geen parodontale vervolgbehandeling; wel gingivitis bij slechte mondhygiëne |
+| PPS-score | Pockets 0–3 millimeter = in orde |
+| Datum en tijd | 01-01-2024 |
+| Toelichting | Geen parodontale vervolgbehandeling; wel gingivitis bij slechte mondhygiëne |
 | Zorgverlener | A.B. Janssen <br/> Tandarts |
-| Zorgorganisatie | Tendens |
+| Zorgaanbieder | Tendens |
 
 <br/>
 
@@ -277,7 +277,7 @@ In onderstaande voorbeelden wordt (zoveel mogelijk) gebruikgemaakt van de patië
 
 <u>Overzichtsscherm</u>
 
-| Naam verrichting | Startdatum verrichting | Zorgverlener | Zorgorganisatie |
+| Naam verrichting | Startdatum en -tijd | Zorgverlener | Zorgaanbieder |
 | --- | --- | --- | --- |
 | Wortelpuntoperatie, per tandwortel, zonder afsluiting | 01-01-2024 | A.B. Janssen <br/> Tandarts | Tendens |
 | Plaatsen opbouw ten behoeve van implantaatkroon | 01-12-2023 | A.B. Janssen <br/> Tandarts | Tendens |
@@ -287,11 +287,11 @@ In onderstaande voorbeelden wordt (zoveel mogelijk) gebruikgemaakt van de patië
 | Geselecteerde regel: Wortelpuntoperatie, per tandwortel, zonder afsluiting | |
 | --- | --- |
 | Naam verrichting | Wortelpuntoperatie, per tandwortel, zonder afsluiting |
-| Startdatum verrichting | 01-01-2024 |
-| Einddatum verrichting | 01-01-2024 |
+| Startdatum en -tijd | 01-01-2024 |
+| Einddatum en -tijd | 01-01-2024 |
 | Manier verrichting | Vrijmaken |
 | Lichaamsdeel | Tand en/of kies |
 | Reden verrichting | Gaatje in je tand of kies |
 | Zorgverlener | A.B. Janssen <br/> Tandarts |
-| Zorgorganisatie | Tendens |
+| Zorgaanbieder | Tendens |
 | Locatie | Praktijk Amsterdam |
