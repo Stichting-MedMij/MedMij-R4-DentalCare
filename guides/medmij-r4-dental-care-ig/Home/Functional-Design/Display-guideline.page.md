@@ -35,10 +35,13 @@ In deze weergaverichtlijn worden een aantal termen gebruikt die extra uitleg beh
 | Acceptatiecriteria | Beschrijving |
 | --- | --- |
 | 1. | De gebruiker kan een datumfilter instellen in het overzichtsscherm van een CIM (bijvoorbeeld via datumselectie, periode of jaar). Dit datumfilter werkt op de medisch relevante datum. |
-| 2. | Voor de overige datavelden in het overzichtsscherm is het mogelijk om te filteren op één of meerdere waarden. Datavelden die leiden tot een te lange lijst van filterwaarden vormen een uitzondering. |
-| 3. | Er is standaard geen filter actief; alle instanties worden getoond tot de gebruiker zelf filtert. |
-| 4. | Na toepassing van een filter wordt het overzicht direct bijgewerkt zonder paginaverversing. |
-| 5. | De filtering blijft behouden na openen en sluiten van het detailscherm van een specifieke instantie. |
+| 2. | De gebruiker kan filteren op zorgaanbieder (medmij-core-dataelement-117 of een semantisch vergelijkbaar concept) en op elk dataveld met een vaste lijst van mogelijke waarden. |
+| 3. | Elk filter (met uitzondering van het datumfilter) toont alleen de waarden die in de instanties van de gebruiker voorkomen. |
+| 4. | De gebruiker kan in een filter (met uitzondering van het datumfilter) één of meerdere waarden kiezen. Het overzicht toont dan de instanties met een van die waarden. |
+| 5. | Als de gebruiker meerdere filters tegelijk gebruikt, dan toont het overzicht alleen de instanties die aan alle filters voldoen. |
+| 6. | Er is standaard geen filter actief; alle instanties worden getoond tot de gebruiker zelf filtert. |
+| 7. | Na toepassing van een filter wordt het overzicht direct bijgewerkt zonder paginaverversing. |
+| 8. | De filtering blijft behouden na openen en sluiten van het detailscherm van een specifieke instantie. |
 
 | ID | Als (rol) | Wil ik (functie) | Zodat ik (doel) |
 | --- | --- | --- | --- |
