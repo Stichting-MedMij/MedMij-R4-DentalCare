@@ -63,8 +63,8 @@ Usage: #example
   * individual = Reference(DentalCare-PractitionerRole-Dijkstra) "B. Dijkstra, Orthodontist"
     * type = "PractitionerRole"
 * period
-  * start = "2025-08-01T09:00:00+01:00"
-  * end = "2025-08-01T09:30:00+01:00"
+  * start = "2025-08-01T09:00:00+02:00"
+  * end = "2025-08-01T09:30:00+02:00"
 * location
   * location = Reference(DentalCare-Location-Orthodontiepraktijk-Dijkstra) "Orthodontiepraktijk Dijkstra"
     * type = "Location"
@@ -398,6 +398,9 @@ Usage: #example
   * value
     * extension[http://hl7.org/fhir/StructureDefinition/data-absent-reason]
       * valueCode = #masked // gemaskeerd BSN
+* identifier[1]
+  * system = "https://orthodontiepraktijk-dijkstra.nl/fhir/NamingSystem/resource-business-identifier"
+  * value = "1513e0a8-4c9e-4016-a319-016c477b0ca5"
 * name[nameInformation]
   * use = #official
   * text = "Berend van de Stok"

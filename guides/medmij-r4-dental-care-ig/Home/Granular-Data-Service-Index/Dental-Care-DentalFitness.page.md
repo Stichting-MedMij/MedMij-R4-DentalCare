@@ -2,33 +2,39 @@
 topic: DentalFitness
 ---
 
-# Retrieve Dental Care - Dental fitness
+# Retrieve Dental Care - Dental Fitness
 
 ## Overview
 | | |
 | --- | --- |
-| **Id** | 900000109 |
-| **Data service name without version (English)** | Retrieve Dental Care - Dental fitness |
-| **Data service name without version (Dutch)** | Verzamelen Mondzorg - Dental fitness |
-| **Data service version** | 1.0.0-rc.2 |
-| **System role(s)** | MZ-DFR-rc.2 (PHR) <br/> MZ-DFB-rc.2 (XIS) |
+| **Id** | 89 |
+| **Data service name without version (English)** | Retrieve Dental Care - Dental Fitness |
+| **Data service name without version (Dutch)** | Verzamelen Mondzorg - Dental Fitness |
+| **Data service version** | 1.0.0 |
+| **System role(s)** | MZ-DFR-1.0.0 (PHR) <br/> MZ-DFB-1.0.0 (XIS) |
 | **Used in Implementation Guide(s)** | [Dental Care](https://simplifier.net/medmij-r4-dental-care/) |
 
 ## Functional model
 | | |
 | --- | --- |
 | **CIM** | DentalFitness (based on the [AMedP-4.4 standard](https://www.coemed.org/files/stanags/03_AMEDP/AMedP-4.4_EDB_V1_E.pdf) authored by NATO) |
-| **Functional version** | 1.0.0-rc.2 |
+| **Functional version** | 1.0.0 |
 
 The Logical Model is included below.
 
 {{page:resource-lm-view-tree, canonical:http://medmij.nl/fhir/StructureDefinition/mz-lm-DentalFitness}}
 
 ## Technical specification
+---
+
+> **Note:** During the review of the granular data services within Dental Care (version 1.0.0-rc.2) by the [HL7 FHIR-NL Validatieteam](https://jira.hl7.org/browse/HN-211), it was advised to remove SNOMED code _440351000146101_ from the DentalFitness ValueSet that is bound on `Observation.valueCodeableConcept`, and instead use code _not-performed_ on `Observation.dataAbsentReason` to convey the fact that no Dental Fitness has been determined by a dentist. This would ensure compatibility with the NATO guideline. It was, however, unfeasible to realize this for the current version of this data service. Note that even though the current implementation might not be the preferred modeling approach, it is still in line with the core FHIR specification, as the comment on `Observation.dataAbsentReason` states that null or exceptional values can be represented by including them in the value set.
+
+---
+
 | | |
 | --- | --- |
-| **FHIR profile(s)** | {{pagelink: FHIRProfilesIndex, text: <text>http://medmij.nl/fhir/StructureDefinition/mz-DentalFitness</text>, anchor: MzDentalFitness}} |
-| **FHIR package** | [medmij.fhir.nl.r4.dentalcare](https://simplifier.net/packages/medmij.fhir.nl.r4.dentalcare) version 1.0.0-rc.2 or compatible |
+| **FHIR profile(s)** | {{pagelink: FHIRProfilesIndex, text:http://medmij.nl/fhir/StructureDefinition/mz-DentalFitness, anchor: MzDentalFitness}} |
+| **FHIR package** | [medmij.fhir.nl.r4.dentalcare](https://simplifier.net/packages/medmij.fhir.nl.r4.dentalcare) version 1.0.0 or compatible |
 | **FHIR version** | R4 |
 | **Search request** | `GET [base]/Observation?code=http://snomed.info/sct|440271000146100` |
 | **Must Support** | <ul> <li> `.identifier` <li> `.subject` <li> `.effectiveDateTime` <li> `.performer` <li> `.valueCodeableConcept` <li> `.meta.tag` (only the [care type](https://simplifier.net/guide/medmij-r4-core-ig/Home/Granular-exchange?version=1.3.0#CareType)) |

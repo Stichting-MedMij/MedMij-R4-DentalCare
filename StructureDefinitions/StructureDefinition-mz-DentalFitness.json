@@ -22,7 +22,7 @@
       ]
     }
   ],
-  "description": "Dental fitness according to the NATO classification system.",
+  "description": "Dental Fitness according to the NATO classification system.",
   "purpose": "This Observation resource represents the DentalFitness Clinical Information Model (CIM) for patient use cases in the context of Dental Care.",
   "copyright": "Copyright and related rights waived via CC0, https://creativecommons.org/publicdomain/zero/1.0/. This does not apply to information from third parties, for example a medical terminology system. The implementer alone is responsible for identifying and obtaining any necessary licenses or authorizations to utilize third party IP in connection with the specification or otherwise.",
   "fhirVersion": "4.0.1",
@@ -32,8 +32,8 @@
       "name": "Dataset MedMij R4 Core 1.3.0 20261005"
     },
     {
-      "identity": "mz-dataset-100-rc2-20261008",
-      "name": "Dataset Mondzorg MedMij 1.0.0-rc.2 20261008"
+      "identity": "mz-dataset-100-2026xxyy",
+      "name": "Dataset Mondzorg MedMij 1.0.0 2026xxyy"
     }
   ],
   "kind": "resource",
@@ -47,7 +47,7 @@
         "id": "Observation",
         "path": "Observation",
         "short": "DentalFitness",
-        "definition": "Dental fitness according to the NATO classification system.",
+        "definition": "Dental Fitness according to the NATO classification system.",
         "alias": [
           "DentalFitness",
           "Measurement",
@@ -56,7 +56,7 @@
         ],
         "mapping": [
           {
-            "identity": "mz-dataset-100-rc2-20261008",
+            "identity": "mz-dataset-100-2026xxyy",
             "map": "mz-dataelement-6",
             "comment": "DentalFitness"
           }
@@ -73,8 +73,7 @@
             }
           ],
           "rules": "open"
-        },
-        "min": 1
+        }
       },
       {
         "id": "Observation.meta.tag:careType",
@@ -85,7 +84,7 @@
         "alias": [
           "Zorgtype"
         ],
-        "min": 1,
+        "min": 0,
         "max": "*",
         "binding": {
           "strength": "required",
@@ -173,7 +172,7 @@
         "path": "Observation.effective[x]",
         "sliceName": "effectiveDateTime",
         "short": "EffectiveDateTime",
-        "definition": "The date and time at which the dental fitness was determined.",
+        "definition": "The date and time at which the Dental Fitness was determined.",
         "alias": [
           "Tijdsindicatie",
           "DatumTijd",
@@ -198,7 +197,7 @@
         "id": "Observation.performer",
         "path": "Observation.performer",
         "short": "Performer",
-        "definition": "The health professional who determined the dental fitness.",
+        "definition": "The health professional who determined the Dental Fitness.",
         "comment": "Each occurrence of the zib HealthProfessional is normally represented by _two_ FHIR resources: a PractitionerRole resource (instance of [nl-core-HealthProfessional-PractitionerRole](http://nictiz.nl/fhir/StructureDefinition/nl-core-HealthProfessional-PractitionerRole)) and a Practitioner resource (instance of [nl-core-HealthProfessional-Practitioner](http://nictiz.nl/fhir/StructureDefinition/nl-core-HealthProfessional-Practitioner)). The Practitioner resource is referenced from the PractitionerRole instance. For this reason, sending systems should fill the reference to the PractitionerRole instance here, and not the Practitioner resource. Receiving systems can then retrieve the reference to the Practitioner resource from that PractitionerRole instance.\n\nIn rare circumstances, there is only a Practitioner instance, in which case it is that instance which will be referenced here. However, since this should be the exception, the nl-core-HealthProfessional-Practitioner profile is not explicitly mentioned as a target profile.",
         "alias": [
           "Uitvoerder"
@@ -224,7 +223,7 @@
             "comment": "HealthcareProvider (implicit, actual mapping is on PractitionerRole.organization)"
           },
           {
-            "identity": "mz-dataset-100-rc2-20261008",
+            "identity": "mz-dataset-100-2026xxyy",
             "map": "mz-dataelement-9",
             "comment": "Performer"
           }
@@ -250,7 +249,7 @@
         "path": "Observation.value[x]",
         "sliceName": "valueCodeableConcept",
         "short": "DentalFitnessValue",
-        "definition": "The dental fitness.",
+        "definition": "The Dental Fitness.",
         "alias": [
           "DentalFitnessWaarde"
         ],
@@ -267,7 +266,7 @@
         },
         "mapping": [
           {
-            "identity": "mz-dataset-100-rc2-20261008",
+            "identity": "mz-dataset-100-2026xxyy",
             "map": "mz-dataelement-8",
             "comment": "DentalFitnessValue"
           }
@@ -277,13 +276,13 @@
         "id": "Observation.note.text",
         "path": "Observation.note.text",
         "short": "Comment",
-        "definition": "Comment on the dental fitness, including comments on for example the circumstances and/or disruptive factors that may influence the result.",
+        "definition": "Comment on the Dental Fitness, including comments on for example the circumstances and/or disruptive factors that may influence the result.",
         "alias": [
           "Toelichting"
         ],
         "mapping": [
           {
-            "identity": "mz-dataset-100-rc2-20261008",
+            "identity": "mz-dataset-100-2026xxyy",
             "map": "mz-dataelement-10",
             "comment": "Comment"
           }

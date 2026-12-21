@@ -213,8 +213,8 @@ Usage: #example
   * individual = Reference(DentalCare-PractitionerRole-De-Ruiter) "D. de Ruiter, Tandarts"
     * type = "PractitionerRole"
 * period
-  * start = "2023-07-22T09:00:00+01:00"
-  * end = "2023-07-22T09:30:00+01:00"
+  * start = "2023-07-22T09:00:00+02:00"
+  * end = "2023-07-22T09:30:00+02:00"
 * reasonReference[problem] = Reference(DentalCare-Problem-Jansen) "Cariës rechterkies"
   * type = "Condition"
   * extension[commentContactReason]
@@ -524,7 +524,7 @@ Usage: #example
   * type = "PractitionerRole"
 * valueCodeableConcept = $PeriodicPeriodontalScreeningScoreCodeSystemURL#ppsscore3 "Pockets groter dan of gelijk aan 6 millimeter = wellicht niet in orde"
 * note
-  * text = "Locale verdieping bij rechterkies; herbeoordeling na hygiëneverbetering."
+  * text = "Lokale verdieping bij rechterkies; herbeoordeling na hygiëneverbetering."
 
 Instance: DentalCare-PeriodicPeriodontalScreeningScore-3-Jansen
 InstanceOf: http://medmij.nl/fhir/StructureDefinition/mz-PeriodicPeriodontalScreeningScore
@@ -637,13 +637,13 @@ Usage: #example
   * tag = $VektisAGB#1200 "Tandartsen"
 * text
   * status = #generated
-  * div = "<div xmlns='http://www.w3.org/1999/xhtml'>Verrichting: Gebitsreiniging<br/>Patiënt: Anita Jansen-van Dijk<br/>Status: Voltooid<br/>Uitgevoerd door: S. Vermeer, Mondhygiënist<br/>Locatie: Praktijklocatie Lindenhof</div>"
+  * div = "<div xmlns='http://www.w3.org/1999/xhtml'>Verrichting: Gebitsreiniging, per vijf minuten<br/>Patiënt: Anita Jansen-van Dijk<br/>Status: Voltooid<br/>Uitgevoerd door: S. Vermeer, Mondhygiënist<br/>Locatie: Praktijklocatie Lindenhof</div>"
 * identifier
   * system = "https://mondzorgcentrum-lindenhof.nl/fhir/NamingSystem/resource-business-identifier"
   * value = "db0ef50b-af32-4b6a-9286-4f21b94fc790"
 * status = #completed
 * category = $SCT#225362009 "tandheelkundige zorg"
-* code = $ProcedureTypeVektisDentalCareCodeSystemOID#M01 "Gebitsreiniging"
+* code = $ProcedureTypeVektisDentalCareCodeSystemOID#M03 "Gebitsreiniging, per vijf minuten"
 * subject = Reference(DentalCare-Patient-Jansen) "Anita Jansen-van Dijk"
   * type = "Patient"
 * performer
@@ -732,6 +732,9 @@ Usage: #example
   * value
     * extension[http://hl7.org/fhir/StructureDefinition/data-absent-reason]
       * valueCode = #masked // gemaskeerd BSN
+* identifier[1]
+  * system = "https://mondzorgcentrum-lindenhof.nl/fhir/NamingSystem/resource-business-identifier"
+  * value = "bb41e5f9-c87b-43ed-91e2-7b74671fb47f"
 * name[nameInformation]
   * extension[nameUsage]
     * valueCode = $HumanNameAssemblyOrder#NL4

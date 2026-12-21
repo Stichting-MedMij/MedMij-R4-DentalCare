@@ -30,10 +30,10 @@ Description: "Oral hygiene."
 * Comment 0..* string "Comment" "Comment on the oral hygiene, including comments on for example the circumstances and/or disruptive factors that may influence the result."
   * ^alias = "Toelichting"
 
-Mapping: MzLmOralHygieneMedMij-100-rc2
+Mapping: MzLmOralHygieneMedMij-100
 Source: MzLmOralHygiene
-Id: mz-dataset-100-rc2-20261008
-Title: "Dataset Mondzorg MedMij 1.0.0-rc.2 20261008"
+Id: mz-dataset-100-2026xxyy
+Title: "Dataset Mondzorg MedMij 1.0.0 2026xxyy"
 * . -> "mz-dataelement-11" "OralHygiene"
 * OralHygieneValue -> "mz-dataelement-13" "OralHygieneValue"
 * Performer -> "mz-dataelement-14" "Performer"

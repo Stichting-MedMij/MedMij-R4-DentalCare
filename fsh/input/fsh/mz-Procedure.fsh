@@ -19,7 +19,7 @@ Description: "Therapeutic or diagnostic procedure undergone by the patient in de
     * ^slicing.discriminator.path = "$this"
     * ^slicing.rules = #open
   * tag contains
-      careType 1..*
+      careType 0..*
   * tag[careType] from http://decor.nictiz.nl/fhir/ValueSet/2.16.840.1.113883.2.4.3.11.60.40.2.17.2.4--20200901000000 (required)
     * ^short = "CareType"
     * ^definition = "The type of the healthcare provider responsible for the delivered care, or more specifically, the specialty of the department and/or health professional that delivered care. It enables patients and systems to interpret the origin and context of medical data."
@@ -43,7 +43,7 @@ Description: "Therapeutic or diagnostic procedure undergone by the patient in de
 * code 1..1
 * code from ProcedureTypeVektisDentalCare_VS (extensible)
   * ^short = "ProcedureType"
-  * ^definition = "The name of the procedure based on the [Prestatiecodelijst Mondzorg (010)](https://tog.vektis.nl/Webinfo.aspx?ID=Prestatiecodelijsten) authored by Vektis."
+  * ^definition = "The name of the procedure based on the [Prestatiecodelijst Mondzorg (010)](https://www.vektis.nl/tog/prestatiecodelijsten) authored by Vektis."
   * ^comment = "Since the _required_ binding of VerrichtingTypeCodelijsten in the nl-core profile does not contain the procedure types relevant for dental care, this profile is not derived from the nl-core profile."
   * ^alias = "VerrichtingType"
 * subject only Reference(Patient or Group or http://nictiz.nl/fhir/StructureDefinition/nl-core-Patient)
@@ -129,10 +129,10 @@ Title: "Dataset MedMij R4 Core 1.3.0 20261005"
 * performedDateTime -> "medmij-core-dataelement-121" "StartDateTime"
 * performer.actor -> "medmij-core-dataelement-117" "HealthcareProvider (implicit, actual mapping is on PractitionerRole.organization)"
 
-Mapping: MzProcedureMedMij-100-rc2
+Mapping: MzProcedureMedMij-100
 Source: MzProcedure
-Id: mz-dataset-100-rc2-20261008
-Title: "Dataset Mondzorg MedMij 1.0.0-rc.2 20261008"
+Id: mz-dataset-100-2026xxyy
+Title: "Dataset Mondzorg MedMij 1.0.0 2026xxyy"
 * -> "mz-dataelement-26" "Procedure"
 * extension[procedureMethod].value[x] -> "mz-dataelement-30" "ProcedureMethod"
 * code -> "mz-dataelement-29" "ProcedureType"

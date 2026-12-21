@@ -20,7 +20,7 @@ Description: "Parafunctional activity."
     * ^slicing.discriminator.path = "$this"
     * ^slicing.rules = #open
   * tag contains
-      careType 1..*
+      careType 0..*
   * tag[careType] from http://decor.nictiz.nl/fhir/ValueSet/2.16.840.1.113883.2.4.3.11.60.40.2.17.2.4--20200901000000 (required)
     * ^short = "CareType"
     * ^definition = "The type of the healthcare provider responsible for the delivered care, or more specifically, the specialty of the department and/or health professional that delivered care. It enables patients and systems to interpret the origin and context of medical data."
@@ -72,10 +72,10 @@ Title: "Dataset MedMij R4 Core 1.3.0 20261005"
 * effectiveDateTime -> "medmij-core-dataelement-119" "EffectiveDateTime"
 * performer -> "medmij-core-dataelement-117" "HealthcareProvider (implicit, actual mapping is on PractitionerRole.organization)"
 
-Mapping: MzParafunctionalActivityMedMij-100-rc2
+Mapping: MzParafunctionalActivityMedMij-100
 Source: MzParafunctionalActivity
-Id: mz-dataset-100-rc2-20261008
-Title: "Dataset Mondzorg MedMij 1.0.0-rc.2 20261008"
+Id: mz-dataset-100-2026xxyy
+Title: "Dataset Mondzorg MedMij 1.0.0 2026xxyy"
 * -> "mz-dataelement-16" "ParafunctionalActivity"
 * performer -> "mz-dataelement-19" "Performer"
 * valueString -> "mz-dataelement-18" "ParafunctionalActivityValue"

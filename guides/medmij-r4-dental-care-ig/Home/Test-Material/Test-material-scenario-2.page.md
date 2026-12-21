@@ -545,7 +545,7 @@
 | CareType | Tandartsen (code '1200' from code system 'Vektis AGB-medische specialismen') |
 | PeriodicPeriodontalScreeningScoreValue | Pockets groter dan of gelijk aan 6 millimeter = wellicht niet in orde (code 'ppsscore3' from code system 'PeriodicPeriodontalScreeningScore') |
 | Performer | D. de Ruiter, Tandarts |
-| Comment | Locale verdieping bij rechterkies; herbeoordeling na hygiëneverbetering. |
+| Comment | Lokale verdieping bij rechterkies; herbeoordeling na hygiëneverbetering. |
 
 ### Periodic Periodontal Screening Score - 01-01-2015
 
@@ -613,7 +613,7 @@
 | Location | Praktijklocatie Lindenhof |
 | Performer | D. de Ruiter, Tandarts |
 
-### Procedure - Gebitsreiniging
+### Procedure - Gebitsreiniging, per vijf minuten
 
 | | |
 | --- | --- |
@@ -621,7 +621,7 @@
 | HealthcareProvider | Mondzorgcentrum Lindenhof |
 | StartDateTime | |
 | EndDateTime | |
-| ProcedureType | Gebitsreiniging (code 'M01' from code system 'Vektis Prestatiecodelijst Mondzorg') |
+| ProcedureType | Gebitsreiniging, per vijf minuten (code 'M03' from code system 'Vektis Prestatiecodelijst Mondzorg') |
 | ProcedureMethod | |
 | ProcedureAnatomicalLocation.Location | |
 | ProcedureAnatomicalLocation.Laterality | |
