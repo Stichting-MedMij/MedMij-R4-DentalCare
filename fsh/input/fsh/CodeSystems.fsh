@@ -15,9 +15,9 @@ Description: "Codes for the periodontal screening for dental plaque-related dise
 * ^caseSensitive = false
 * ^content = #complete
 * ^count = 3
-* #ppsscore1 "Pockets 0-3 millimeter = in orde"
-* #ppsscore2 "Pockets 4-5 millimeter = mogelijk in orde"
-* #ppsscore3 "Pockets groter dan of gelijk aan 6 millimeter = wellicht niet in orde"
+* #ppsscore1 "Pockets 0-3 millimeter"
+* #ppsscore2 "Pockets 4-5 millimeter"
+* #ppsscore3 "Pockets groter dan of gelijk aan 6 millimeter"
 
 CodeSystem: ProcedureTypeVektisDentalCare_CS
 Id: ProcedureTypeVektisDentalCare

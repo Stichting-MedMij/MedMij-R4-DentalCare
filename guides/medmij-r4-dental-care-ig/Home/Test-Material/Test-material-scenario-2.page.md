@@ -531,7 +531,7 @@
 | HealthcareProvider | Mondzorgcentrum Lindenhof |
 | EffectiveDateTime | 11-02-2022 10:43 |
 | CareType | Tandartsen (code '1200' from code system 'Vektis AGB-medische specialismen') |
-| PeriodicPeriodontalScreeningScoreValue | Pockets 4-5 millimeter = mogelijk in orde (code 'ppsscore2' from code system 'PeriodicPeriodontalScreeningScore') |
+| PeriodicPeriodontalScreeningScoreValue | Pockets 4-5 millimeter (code 'ppsscore2' from code system 'PeriodicPeriodontalScreeningScore') |
 | Performer | D. de Ruiter, Tandarts |
 | Comment | Paro-preventietraject |
 
@@ -543,7 +543,7 @@
 | HealthcareProvider | Mondzorgcentrum Lindenhof |
 | EffectiveDateTime | 11-04-2022 09:40 |
 | CareType | Tandartsen (code '1200' from code system 'Vektis AGB-medische specialismen') |
-| PeriodicPeriodontalScreeningScoreValue | Pockets groter dan of gelijk aan 6 millimeter = wellicht niet in orde (code 'ppsscore3' from code system 'PeriodicPeriodontalScreeningScore') |
+| PeriodicPeriodontalScreeningScoreValue | Pockets groter dan of gelijk aan 6 millimeter (code 'ppsscore3' from code system 'PeriodicPeriodontalScreeningScore') |
 | Performer | D. de Ruiter, Tandarts |
 | Comment | Lokale verdieping bij rechterkies; herbeoordeling na hygiëneverbetering. |
 
@@ -555,7 +555,7 @@
 | HealthcareProvider | |
 | EffectiveDateTime | 01-01-2015 |
 | CareType | Tandartsen (code '1200' from code system 'Vektis AGB-medische specialismen') |
-| PeriodicPeriodontalScreeningScoreValue | Pockets 0-3 millimeter = in orde (code 'ppsscore1' from code system 'PeriodicPeriodontalScreeningScore') |
+| PeriodicPeriodontalScreeningScoreValue | Pockets 0-3 millimeter (code 'ppsscore1' from code system 'PeriodicPeriodontalScreeningScore') |
 | Performer | |
 | Comment | |
 

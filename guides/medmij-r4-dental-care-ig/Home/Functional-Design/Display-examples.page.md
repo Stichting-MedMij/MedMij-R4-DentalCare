@@ -258,14 +258,14 @@ In onderstaande voorbeelden wordt (zoveel mogelijk) gebruikgemaakt van de patië
 
 | PPS-score | Datum en tijd | Zorgverlener | Toelichting | Zorgaanbieder |
 | --- | --- | --- | --- | --- |
-| Pockets 0–3 millimeter = in orde | 01-01-2024 | A.B. Janssen <br/> Tandarts | Geen parodontale vervolgbehandeling; wel gingivitis bij slechte mondhygiëne | Tendens |
-| Pockets 4–5 millimeter = mogelijk in orde | 01-12-2023 | A.B. Janssen <br/> Tandarts | Paro-preventietraject | Tendens |
+| Pockets 0-3 millimeter | 01-01-2024 | A.B. Janssen <br/> Tandarts | Geen parodontale vervolgbehandeling; wel gingivitis bij slechte mondhygiëne | Tendens |
+| Pockets 4-5 millimeter | 01-12-2023 | A.B. Janssen <br/> Tandarts | Paro-preventietraject | Tendens |
 
 <u>Detailscherm</u>
 
-| Geselecteerde regel: Pockets 0–3 millimeter = in orde | |
+| Geselecteerde regel: Pockets 0-3 millimeter | |
 | --- | --- |
-| PPS-score | Pockets 0–3 millimeter = in orde |
+| PPS-score | Pockets 0-3 millimeter |
 | Datum en tijd | 01-01-2024 |
 | Toelichting | Geen parodontale vervolgbehandeling; wel gingivitis bij slechte mondhygiëne |
 | Zorgverlener | A.B. Janssen <br/> Tandarts |

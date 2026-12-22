@@ -24,7 +24,7 @@
   },
   "text": {
     "status": "generated",
-    "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">Observatie: Periodic Periodontal Screening<br/>Patiënt: Erik van Oranje<br/>Datum/Tijd: 2025-05-20 10:05<br/>Score: Pockets 0-3 millimeter = in orde<br/>Uitgevoerd door: S. Vermeer, Mondhygiënist</div>"
+    "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">Observatie: Periodic Periodontal Screening<br/>Patiënt: Erik van Oranje<br/>Datum/Tijd: 2025-05-20 10:05<br/>Score: Pockets 0-3 millimeter<br/>Uitgevoerd door: S. Vermeer, Mondhygiënist</div>"
   },
   "identifier": [
     {
@@ -51,7 +51,7 @@
       {
         "code": "ppsscore1",
         "system": "http://medmij.nl/fhir/CodeSystem/PeriodicPeriodontalScreeningScore",
-        "display": "Pockets 0-3 millimeter = in orde"
+        "display": "Pockets 0-3 millimeter"
       }
     ]
   },
