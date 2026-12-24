@@ -35,7 +35,7 @@ In deze weergaverichtlijn worden een aantal termen gebruikt die extra uitleg beh
 | Acceptatiecriteria | Beschrijving |
 | --- | --- |
 | 1. | De gebruiker kan een datumfilter instellen in het overzichtsscherm van een CIM (bijvoorbeeld via datumselectie, periode of jaar). Dit datumfilter werkt op de medisch relevante datum. |
-| 2. | De gebruiker kan filteren op zorgaanbieder (medmij-core-dataelement-117 of een semantisch vergelijkbaar concept) en op elk dataveld met een vaste lijst van mogelijke waarden. |
+| 2. | De gebruiker kan filteren op zorgaanbieder (medmij-core-dataelement-117 of een semantisch vergelijkbaar concept) en op elk dataveld in het overzicht met een vaste lijst van mogelijke waarden. |
 | 3. | Elk filter (met uitzondering van het datumfilter) toont alleen de waarden die in de instanties van de gebruiker voorkomen. |
 | 4. | De gebruiker kan in een filter (met uitzondering van het datumfilter) één of meerdere waarden kiezen. Het overzicht toont dan de instanties met een van die waarden. |
 | 5. | Als de gebruiker meerdere filters tegelijk gebruikt, dan toont het overzicht alleen de instanties die aan alle filters voldoen. |
@@ -56,19 +56,7 @@ In deze weergaverichtlijn worden een aantal termen gebruikt die extra uitleg beh
 
 | ID | Als (rol) | Wil ik (functie) | Zodat ik (doel) |
 | --- | --- | --- | --- |
-| 4 | PGO-gebruiker | Beschikbaar gestelde gegevens in het overzicht kunnen sorteren | Snel de juiste gegevens kan inzien |
-
-| Acceptatiecriteria | Beschrijving |
-| --- | --- |
-| 1. | In het overzichtsscherm kan minimaal op de medisch relevante datum worden gesorteerd, maar bij voorkeur is sorteren op alle datavelden mogelijk. |
-| 2. | Als er wordt gesorteerd op een datumveld, dan wordt het overzicht ververst en worden de gegevens getoond van meest recent naar minst recent, of andersom. |
-| 3. | Als er wordt gesorteerd op een numeriek veld, dan wordt het overzicht ververst en worden de gegevens getoond van klein naar groot, of andersom. |
-| 4. | Als er wordt gesorteerd op een tekstueel veld, dan wordt het overzicht ververst en worden de gegevens getoond op alfabetische volgorde, of andersom. |
-| 5. | De sortering blijft behouden na openen en sluiten van het detailscherm van een specifieke instantie. |
-
-| ID | Als (rol) | Wil ik (functie) | Zodat ik (doel) |
-| --- | --- | --- | --- |
-| 5 | PGO-gebruiker | Alle beschikbaar gestelde gegevens in de PGO kunnen inzien | Geen beschikbare informatie mis |
+| 4 | PGO-gebruiker | Alle beschikbaar gestelde gegevens in de PGO kunnen inzien | Geen beschikbare informatie mis |
 
 | Acceptatiecriteria | Beschrijving |
 | --- | --- |
@@ -76,7 +64,7 @@ In deze weergaverichtlijn worden een aantal termen gebruikt die extra uitleg beh
 
 | ID | Als (rol) | Wil ik (functie) | Zodat ik (doel) |
 | --- | --- | --- | --- |
-| 6 | PGO-gebruiker | Beschikbaar gestelde gegevens op een patiëntvriendelijke manier kunnen inzien | De gegevens op een juiste manier kan interpreteren |
+| 5 | PGO-gebruiker | Beschikbaar gestelde gegevens op een patiëntvriendelijke manier kunnen inzien | De gegevens op een juiste manier kan interpreteren |
 
 | Acceptatiecriteria | Beschrijving |
 | --- | --- |
@@ -86,7 +74,7 @@ In deze weergaverichtlijn worden een aantal termen gebruikt die extra uitleg beh
 
 | ID | Als (rol) | Wil ik (functie) | Zodat ik (doel) |
 | --- | --- | --- | --- |
-| 7 | PGO-gebruiker | De context of het domein van mijn gegevens kunnen inzien | Weet waar mijn gegevens vandaan komen en deze beter kan interpreteren |
+| 6 | PGO-gebruiker | De context of het domein van mijn gegevens kunnen inzien | Weet waar mijn gegevens vandaan komen en deze beter kan interpreteren |
 
 | Acceptatiecriteria | Beschrijving |
 | --- | --- |
