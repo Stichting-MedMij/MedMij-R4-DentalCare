@@ -10,14 +10,14 @@ Dit zijn weergavevoorbeelden voor de granulaire gegevensdiensten binnen Mondzorg
 ## Doel
 De weergavevoorbeelden hebben als doel om duidelijke handvatten te bieden voor een patiëntvriendelijke en begrijpelijke weergave van mondzorggegevens in PGO's. Deze voorbeelden ondersteunen ontwikkelaars en zorgverleners bij het:
 - gebruiken van begrijpelijke en patiëntvriendelijke termen en toelichtingen;
-- structureren en presenteren van een overzicht van beeldgegevens op een manier die aansluit bij de informatiebehoefte van PGO-gebruikers.
+- structureren en presenteren van een overzicht van mondzorggegevens op een manier die aansluit bij de informatiebehoefte van patiënten.
 
-Naast de weergavevoorbeelden is ook een {{pagelink: Weergaverichtlijn, text: weergaverichtlijn}} opgesteld. De weergaverichtlijn beschrijft adviezen waaraan bij voorkeur wordt voldaan om deze gegevensdienst correct te ondersteunen en de weergavevoorbeelden bestaan daaropvolgend uit visuele en UX-uitwerkingen die aangeven hoe de functionaliteit patiëntvriendelijk kan worden gepresenteerd.
+Naast de weergavevoorbeelden is ook een {{pagelink: Weergaverichtlijn, text: weergaverichtlijn}} opgesteld. De weergaverichtlijn beschrijft adviezen waaraan bij voorkeur wordt voldaan om deze gegevensdiensten correct te ondersteunen en de weergavevoorbeelden bestaan daaropvolgend uit visuele en UX-uitwerkingen die aangeven hoe de gegevensdiensten patiëntvriendelijk kunnen worden gepresenteerd.
 
 Merk op dat in de specificaties van de granulaire gegevensdiensten patiëntvriendelijke termen en toelichtingen zijn opgenomen die gebruikt kunnen worden bij de visuele weergave van de mondzorggegevens in PGO's.
 
 ## Weergave in PGO
-Nadat de gebruiker beschikbare mondzorggegevens heeft opgehaald bij één of meerdere zorgaanbieders, kan de gebruiker vanuit het hoofdmenu navigeren naar de overzichtsschermen waar deze gegevens kunnen worden bekeken.
+Nadat de PGO-gebruiker beschikbare mondzorggegevens heeft opgehaald bij één of meerdere zorgaanbieders, kan de gebruiker vanuit het hoofdmenu navigeren naar de overzichtsschermen waar deze gegevens kunnen worden bekeken.
 
 ### Overzichtsscherm mondzorg
 Er zijn twee weergaven gedefinieerd voor het overzicht van de mondzorggegevens:
@@ -66,7 +66,7 @@ In onderstaande voorbeelden wordt (zoveel mogelijk) gebruikgemaakt van de patië
 | ASA-score | Datum en tijd | Zorgverlener | Toelichting | Zorgaanbieder |
 | --- | --- | --- | --- | --- |
 | ASA-score 1: Gezond | 01-01-2024 | A.B. Janssen <br/> Tandarts | | Tendens |
-| ASA-score 2: Lichte ziekte, zonder beperkingen in het dagelijks leven | 01-12-2023 | A.B. Janssen <br/> Tandarts | Allergisch voor hooikoorts, rookt 12 sigaretten per dag, gebruikt medicatie Cetirizine | Tendens |
+| ASA-score 2: Lichte ziekte, zonder beperkingen in het dagelijks leven | 01-12-2023 | A.B. Janssen <br/> Tandarts | Allergisch voor hooikoorts, rookt 12 sigaretten per dag, gebruikt medicatie cetirizine | Tendens |
 
 <u>Detailscherm</u>
 
@@ -115,23 +115,23 @@ In onderstaande voorbeelden wordt (zoveel mogelijk) gebruikgemaakt van de patië
 
 <u>Detailscherm</u>
 
+| Geselecteerde regel: Zorgkantoor Groningen | |
+| --- | --- |
+| Naam verzekeraar | Zorgkantoor Groningen |
+| Begindatum en -tijd | 01-01-2025 |
+| Einddatum en -tijd | 31-12-2025 |
+| Soort verzekering | Basis verzekerd |
+| Identificatienummer | 3332 |
+| Nummer verzekerde | 2312312312 |
+
+<u>Detailscherm</u>
+
 | Geselecteerde regel: J.L. Teunissen | |
 | --- | --- |
 | Naam betaler | J.L. Teunissen |
 | Naam bank | ING Bank |
 | Code bank | INGBNL2A |
 | Rekeningnummer | NL91INGB0417164300 |
-
-<u>Detailscherm</u>
-
-| Geselecteerde regel: Zorgkantoor Groningen | |
-| --- | --- |
-| Naam verzekeraar | Zorgkantoor Groningen |
-| Begindatum en -tijd | 01-01-2025 |
-| Einddatum en -tijd | 31-12-2025 |
-| Soort verzekering | Basis verzekering |
-| Identificatienummer | 3332 |
-| Nummer verzekerde | 2312312312 |
 
 <br/>
 
@@ -141,18 +141,9 @@ In onderstaande voorbeelden wordt (zoveel mogelijk) gebruikgemaakt van de patië
 
 | Doel behandeling | Datum en tijd | Zorgaanbieder |
 | --- | --- | --- |
-| Tandvleesontsteking behandelen | 04-04-2024 | Tendens |
 | Vullen gaatje rechterkies | 05-05-2025 | Tendens |
 | Kan kauwen: zonder pijn | 15-12-2024 | Tendens |
-
-<u>Detailscherm</u>
-
-| Geselecteerde regel: Tandvleesontsteking behandelen | |
-| --- | --- |
-| Doel behandeling | Tandvleesontsteking behandelen |
-| Datum en tijd | 04-04-2024 |
-| Prioriteit | Hoge prioriteit |
-| Zorgaanbieder | Tendens |
+| Tandvleesontsteking behandelen | 04-04-2024 | Tendens |
 
 <u>Detailscherm</u>
 
@@ -165,6 +156,15 @@ In onderstaande voorbeelden wordt (zoveel mogelijk) gebruikgemaakt van de patië
 | Probleem | slecht op elkaar passen van je tanden of kiezen |
 | Datum en tijd | 15-12-2024 |
 | Prioriteit | |
+| Zorgaanbieder | Tendens |
+
+<u>Detailscherm</u>
+
+| Geselecteerde regel: Tandvleesontsteking behandelen | |
+| --- | --- |
+| Doel behandeling | Tandvleesontsteking behandelen |
+| Datum en tijd | 04-04-2024 |
+| Prioriteit | Hoge prioriteit |
 | Zorgaanbieder | Tendens |
 
 <br/>
@@ -238,7 +238,7 @@ In onderstaande voorbeelden wordt (zoveel mogelijk) gebruikgemaakt van de patië
 | Schadelijke gewoonte met tanden | Datum en tijd | Zorgverlener | Toelichting | Zorgaanbieder |
 | --- | --- | --- | --- | --- |
 | Overmatig knarsen bij stress | 01-01-2024 | A.B. Janssen <br/> Tandarts | | Tendens |
-| Erosie door het drinken van vruchtensap | 01-12-2023 | A.B. Janssen <br/> Tandarts | Erosie in vergevorderd stadium | Tendens |
+| Nagelbijten | 01-12-2023 | A.B. Janssen <br/> Tandarts | Erosie in vergevorderd stadium | Tendens |
 
 <u>Detailscherm</u>
 

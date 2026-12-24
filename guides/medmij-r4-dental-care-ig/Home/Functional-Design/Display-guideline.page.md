@@ -7,7 +7,7 @@ topic: Weergaverichtlijn
 ## Inleiding
 Deze weergaverichtlijn is opgesteld voor de PGO's in het kader van de granulaire gegevensdiensten binnen Mondzorg. Deze beschrijft adviezen waaraan bij voorkeur wordt voldaan om deze gegevensdiensten correct te ondersteunen. Het streven is om deze richtlijn in de toekomst als blauwdruk te gebruiken voor een set functionele eisen waaraan een PGO altijd moet voldoen om gekwalificeerd te worden voor de granulaire gegevensdiensten.
 
-Naast de weergaverichtlijn zijn ter ondersteuning ook {{pagelink: Weergavevoorbeelden, text: weergavevoorbeelden}} opgesteld. De weergavevoorbeelden bestaan uit visuele richtlijnen en UX-uitwerkingen die aangeven hoe de functionaliteit patiëntvriendelijk kan worden gepresenteerd.
+Naast de weergaverichtlijn zijn ter ondersteuning ook {{pagelink: Weergavevoorbeelden, text: weergavevoorbeelden}} opgesteld. De weergavevoorbeelden bestaan uit visuele richtlijnen en UX-uitwerkingen die aangeven hoe de gegevensdiensten patiëntvriendelijk kan worden gepresenteerd.
 
 In deze weergaverichtlijn worden een aantal termen gebruikt die extra uitleg behoeven:
 - Met de term _instantie (van een CIM)_ wordt één ingevulde set van gegevens bedoeld die is opgebouwd volgens het functionele model van de CIM, zoals een enkele bloeddrukmeting van een persoon op een bepaald moment. Bij granulaire gegevensuitwisseling worden dus één of meerdere instanties van een CIM uitgewisseld, en niet de CIM zelf.
@@ -17,7 +17,7 @@ In deze weergaverichtlijn worden een aantal termen gebruikt die extra uitleg beh
 ## Richtlijnen voor PGO
 | ID | Als (rol) | Wil ik (functie) | Zodat ik (doel) |
 | --- | --- | --- | --- |
-| 1 | Zorggebruiker | Alle beschikbaar gestelde instanties van een CIM in het bijbehorende overzicht op chronologische volgorde zien | Niet hoef te sorteren om de juiste gegevens te vinden |
+| 1 | PGO-gebruiker | Alle beschikbaar gestelde instanties van een CIM in het bijbehorende overzicht op chronologische volgorde zien | Niet hoef te sorteren om de juiste gegevens te vinden |
 
 | Acceptatiecriteria | Beschrijving |
 | --- | --- |
@@ -30,7 +30,7 @@ In deze weergaverichtlijn worden een aantal termen gebruikt die extra uitleg beh
 
 | ID | Als (rol) | Wil ik (functie) | Zodat ik (doel) |
 | --- | --- | --- | --- |
-| 2 | Zorggebruiker | Beschikbaar gestelde gegevens in het overzicht kunnen filteren | Snel de juiste gegevens kan inzien |
+| 2 | PGO-gebruiker | Beschikbaar gestelde gegevens in het overzicht kunnen filteren | Snel de juiste gegevens kan inzien |
 
 | Acceptatiecriteria | Beschrijving |
 | --- | --- |
@@ -45,18 +45,18 @@ In deze weergaverichtlijn worden een aantal termen gebruikt die extra uitleg beh
 
 | ID | Als (rol) | Wil ik (functie) | Zodat ik (doel) |
 | --- | --- | --- | --- |
-| 3 | Zorggebruiker | Beschikbaar gestelde gegevens in het overzicht kunnen doorzoeken | Snel de juiste gegevens kan inzien |
+| 3 | PGO-gebruiker | Beschikbaar gestelde gegevens in het overzicht kunnen doorzoeken | Snel de juiste gegevens kan inzien |
 
 | Acceptatiecriteria | Beschrijving |
 | --- | --- |
 | 1. | Zoeken op (delen van) de gegevens in het overzichtsscherm via een zoekbalk is mogelijk. De medisch relevante datum vormt hierop een uitzondering, omdat hier al op kan worden gefilterd. |
-| 2. | Invoer in de zoekbalk filtert de rijen in realtime of na bevestiging (bijvoorbeeld Enter-toets). |
+| 2. | Invoer in de zoekbalk filtert de rijen in realtime of na bevestiging (bijvoorbeeld met de Enter-toets). |
 | 3. | Invoer in de zoekbalk filtert de rijen op basis van deels overeenkomende waarden in de kolommen ('contains'). |
 | 4. | De zoekterm wordt niet hoofdlettergevoelig behandeld (i.e. zoeken is case insensitive). |
 
 | ID | Als (rol) | Wil ik (functie) | Zodat ik (doel) |
 | --- | --- | --- | --- |
-| 4 | Zorggebruiker | Beschikbaar gestelde gegevens in het overzicht kunnen sorteren | Snel de juiste gegevens kan inzien |
+| 4 | PGO-gebruiker | Beschikbaar gestelde gegevens in het overzicht kunnen sorteren | Snel de juiste gegevens kan inzien |
 
 | Acceptatiecriteria | Beschrijving |
 | --- | --- |
@@ -68,7 +68,7 @@ In deze weergaverichtlijn worden een aantal termen gebruikt die extra uitleg beh
 
 | ID | Als (rol) | Wil ik (functie) | Zodat ik (doel) |
 | --- | --- | --- | --- |
-| 5 | Zorggebruiker | Alle beschikbaar gestelde gegevens in de PGO kunnen inzien | Geen beschikbare informatie mis |
+| 5 | PGO-gebruiker | Alle beschikbaar gestelde gegevens in de PGO kunnen inzien | Geen beschikbare informatie mis |
 
 | Acceptatiecriteria | Beschrijving |
 | --- | --- |
@@ -76,10 +76,18 @@ In deze weergaverichtlijn worden een aantal termen gebruikt die extra uitleg beh
 
 | ID | Als (rol) | Wil ik (functie) | Zodat ik (doel) |
 | --- | --- | --- | --- |
-| 6 | Zorggebruiker | Beschikbaar gestelde gegevens op een patiëntvriendelijke manier kunnen inzien | De gegevens op een juiste manier kan interpreteren |
+| 6 | PGO-gebruiker | Beschikbaar gestelde gegevens op een patiëntvriendelijke manier kunnen inzien | De gegevens op een juiste manier kan interpreteren |
 
 | Acceptatiecriteria | Beschrijving |
 | --- | --- |
 | 1. | De labelnamen van de datavelden in het overzichtsscherm en detailscherm zijn begrijpelijk en gebruiksvriendelijk geformuleerd. In verband met beperkte schermruimte mogen de labelnamen van de datavelden in het overzichtsscherm op mobiele apparaten worden weggelaten. |
 | 2. | Voor de CIM ASAScore is het verplicht om patiëntvriendelijke toelichting bij elke score te tonen, namelijk de toelichting die is opgenomen in de granulaire gegevensdienst als onderdeel van de [specifieke weergaverichtlijnen](https://simplifier.net/guide/medmij-r4-core-ig/Home/Granular-Data-Service-Index/MedMij-Core-ASAScore?version=1.4.0#PatientFriendlyExplanations), of equivalente toelichting. |
 | 3. | Voor de CIM DentalFitness is het verplicht om patiëntvriendelijke toelichting bij elke klasse te tonen, namelijk de toelichting die is opgenomen in de granulaire gegevensdienst als onderdeel van de {{pagelink: DentalFitness, text: specifieke weergaverichtlijnen, anchor: PatientFriendlyExplanations}}, of equivalente toelichting. |
+
+| ID | Als (rol) | Wil ik (functie) | Zodat ik (doel) |
+| --- | --- | --- | --- |
+| 7 | PGO-gebruiker | De context of het domein van mijn gegevens kunnen inzien | Weet waar mijn gegevens vandaan komen en deze beter kan interpreteren |
+
+| Acceptatiecriteria | Beschrijving |
+| --- | --- |
+| 1. | Voor elke instantie is de context of het domein (Zorgtype, medmij-core-dataelement-123) duidelijk zichtbaar, bijvoorbeeld in het bijbehorende detailscherm of in het overzichtsscherm (wanneer gegevens gegroepeerd zijn per domein). |

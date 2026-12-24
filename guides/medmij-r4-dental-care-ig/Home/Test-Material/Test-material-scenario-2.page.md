@@ -214,7 +214,7 @@
 | CareType | Tandartsen (code '1200' from code system 'Vektis AGB-medische specialismen') |
 | ASAScoreValue | ASA-score 2 (code '413496000' from code system 'SNOMED CT') |
 | Performer | D. de Ruiter, Tandarts |
-| Comment | Allergisch voor hooikoorts, rookt 12 sigaretten per dag, gebruikt medicatie Cetirizine |
+| Comment | Allergisch voor hooikoorts, rookt 12 sigaretten per dag, gebruikt medicatie cetirizine |
 
 ### ASA Score - 11-04-2022
 
@@ -226,7 +226,7 @@
 | CareType | Tandartsen (code '1200' from code system 'Vektis AGB-medische specialismen') |
 | ASAScoreValue | ASA-score 3 (code '413497009' from code system 'SNOMED CT') |
 | Performer | D. de Ruiter, Tandarts |
-| Comment | Acute luchtwegklachten bij hooikoorts; rookt nog; Cetirizine onvoldoende werkzaam. Extra voorzichtigheid bij lokale anesthesie. |
+| Comment | Acute luchtwegklachten bij hooikoorts; rookt nog; cetirizine onvoldoende werkzaam. Extra voorzichtigheid bij lokale anesthesie. |
 
 ### ASA Score - 01-01-2015
 
