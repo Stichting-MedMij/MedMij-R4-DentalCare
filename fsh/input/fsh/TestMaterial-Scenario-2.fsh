@@ -20,7 +20,7 @@ Usage: #example
   * type = "PractitionerRole"
 * valueCodeableConcept = $SCT#413496000 "ASA-score 2"
 * note
-  * text = "Allergisch voor hooikoorts, rookt 12 sigaretten per dag, gebruikt medicatie Cetirizine"
+  * text = "Allergisch voor hooikoorts, rookt 12 sigaretten per dag, gebruikt medicatie cetirizine"
 
 Instance: DentalCare-ASAScore-2-Jansen
 InstanceOf: http://medmij.nl/fhir/StructureDefinition/medmij-core-ASAScore
@@ -42,7 +42,7 @@ Usage: #example
   * type = "PractitionerRole"
 * valueCodeableConcept = $SCT#413497009 "ASA-score 3"
 * note
-  * text = "Acute luchtwegklachten bij hooikoorts; rookt nog; Cetirizine onvoldoende werkzaam. Extra voorzichtigheid bij lokale anesthesie."
+  * text = "Acute luchtwegklachten bij hooikoorts; rookt nog; cetirizine onvoldoende werkzaam. Extra voorzichtigheid bij lokale anesthesie."
 
 Instance: DentalCare-ASAScore-3-Jansen
 InstanceOf: http://medmij.nl/fhir/StructureDefinition/medmij-core-ASAScore

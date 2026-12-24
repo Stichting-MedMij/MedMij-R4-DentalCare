@@ -24,6 +24,24 @@ The Logical Model is included below.
 
 {{page:resource-lm-view-tree, canonical:http://medmij.nl/fhir/StructureDefinition/mz-lm-OralHygiene}}
 
+### <a name="SpecificDisplayGuidance"></a> Specific display guidance
+#### <a name="PatientFriendlyTerms"></a> Patient-friendly terms
+The following table lists patient-friendly terms (in Dutch) that can be used as labels for the concepts in the functional model.
+
+| Concept id | Logical element | Patient-friendly term |
+| --- | --- | --- |
+| mz-dataelement-11 | OralHygiene | Mondhygiëne |
+| medmij-core-dataelement-119 | EffectiveDateTime | Datum en tijd |
+| mz-dataelement-13 | OralHygieneValue | Mondhygiëne |
+| mz-dataelement-14 | Performer | Zorgverlener |
+
+#### <a name="PatientFriendlyExplanations"></a> Patient-friendly explanations
+The following table lists patient-friendly explanations (in Dutch) that can be used to give more guidance on the meaning of the concepts in the functional model.
+
+| Concept id | Logical element | Patient-friendly explanation |
+| --- | --- | --- |
+| mz-dataelement-11 | OralHygiene | Mondhygiëne is de (dagelijkse) verzorging van de mond en het gebit om deze gezond te houden en daardoor gaatjes (cariës) en tandvleesontstekingen te voorkomen. |
+
 ## Technical specification
 | | |
 | --- | --- |

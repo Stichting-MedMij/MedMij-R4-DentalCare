@@ -24,6 +24,24 @@ The Logical Model is included below.
 
 {{page:resource-lm-view-tree, canonical:http://medmij.nl/fhir/StructureDefinition/mz-lm-ParafunctionalActivity}}
 
+### <a name="SpecificDisplayGuidance"></a> Specific display guidance
+#### <a name="PatientFriendlyTerms"></a> Patient-friendly terms
+The following table lists patient-friendly terms (in Dutch) that can be used as labels for the concepts in the functional model.
+
+| Concept id | Logical element | Patient-friendly term |
+| --- | --- | --- |
+| mz-dataelement-16 | ParafunctionalActivity | Schadelijke gewoonte met tanden |
+| medmij-core-dataelement-119 | EffectiveDateTime | Datum en tijd |
+| mz-dataelement-18 | ParafunctionalActivityValue | Schadelijke gewoonte met tanden |
+| mz-dataelement-19 | Performer | Zorgverlener |
+
+#### <a name="PatientFriendlyExplanations"></a> Patient-friendly explanations
+The following table lists patient-friendly explanations (in Dutch) that can be used to give more guidance on the meaning of the concepts in the functional model.
+
+| Concept id | Logical element | Patient-friendly explanation |
+| --- | --- | --- |
+| mz-dataelement-16 | ParafunctionalActivity | Parafuncties zijn mondbewegingen die niets met kauwen, slikken of spreken te maken hebben (zoals tandenknarsen). |
+
 ## Technical specification
 | | |
 | --- | --- |

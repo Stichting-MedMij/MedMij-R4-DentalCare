@@ -24,6 +24,24 @@ The Logical Model is included below.
 
 {{page:resource-lm-view-tree, canonical:http://medmij.nl/fhir/StructureDefinition/mz-lm-CariesRisk}}
 
+### <a name="SpecificDisplayGuidance"></a> Specific display guidance
+#### <a name="PatientFriendlyTerms"></a> Patient-friendly terms
+The following table lists patient-friendly terms (in Dutch) that can be used as labels for the concepts in the functional model.
+
+| Concept id | Logical element | Patient-friendly term |
+| --- | --- | --- |
+| mz-dataelement-1 | CariesRisk | Risico op gaatjes |
+| medmij-core-dataelement-119 | EffectiveDateTime | Datum en tijd |
+| mz-dataelement-3 | CariesRiskValue | Risico op gaatjes |
+| mz-dataelement-4 | Performer | Zorgverlener |
+
+#### <a name="PatientFriendlyExplanations"></a> Patient-friendly explanations
+The following table lists patient-friendly explanations (in Dutch) that can be used to give more guidance on the meaning of the concepts in the functional model.
+
+| Concept id | Logical element | Patient-friendly explanation |
+| --- | --- | --- |
+| mz-dataelement-1 | CariesRisk | Cariës (of tandbederf) is een proces waarbij in eerste instantie het tandglazuur wordt aangetast en bij voortzetting ook het tandbeen (dentine). Hierdoor ontstaan gaatjes. |
+
 ## Technical specification
 | | |
 | --- | --- |

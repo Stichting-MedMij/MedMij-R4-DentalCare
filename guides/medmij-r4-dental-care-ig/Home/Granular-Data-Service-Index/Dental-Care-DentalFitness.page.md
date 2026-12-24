@@ -24,6 +24,26 @@ The Logical Model is included below.
 
 {{page:resource-lm-view-tree, canonical:http://medmij.nl/fhir/StructureDefinition/mz-lm-DentalFitness}}
 
+### <a name="SpecificDisplayGuidance"></a> Specific display guidance
+#### <a name="PatientFriendlyTerms"></a> Patient-friendly terms
+The following table lists patient-friendly terms (in Dutch) that can be used as labels for the concepts in the functional model.
+
+| Concept id | Logical element | Patient-friendly term |
+| --- | --- | --- |
+| mz-dataelement-6 | DentalFitness | Dental Fitness |
+| medmij-core-dataelement-119 | EffectiveDateTime | Datum en tijd |
+| mz-dataelement-8 | DentalFitnessValue | Dental Fitness-score |
+| mz-dataelement-9 | Performer | Zorgverlener |
+
+#### <a name="PatientFriendlyExplanations"></a> Patient-friendly explanations
+The following table lists patient-friendly explanations (in Dutch) that can be used to give more guidance on the meaning of the concepts in the functional model.
+
+| Concept id | Logical element | Patient-friendly explanation |
+| --- | --- | --- |
+| mz-dataelement-6 | DentalFitness | De Dental Fitness Classificatie (DFC) is een tandheelkundige risico-inventarisatie en geeft aan in welke mate een militair kans loopt op tandheelkundige problemen welke (directe) behandeling behoeven binnen de 12 maanden vanaf het moment van vaststellen. |
+
+The (Dutch) synonyms in the {{pagelink: TerminologyIndex, text: DentalFitness ValueSet, anchor: ValueSetDentalFitness}} can be used as patient-friendly explanations next to the value of the DentalFitnessValue concept (mz-dataelement-8). These explanations are based on the [AMedP-4.4 standard](https://www.coemed.org/files/stanags/03_AMEDP/AMedP-4.4_EDB_V1_E.pdf) authored by NATO, and Richtlijn 473 (Richtlijn bepaling Dental Fitness (2023)) authored by the Dutch Ministry of Defence.
+
 ## Technical specification
 ---
 

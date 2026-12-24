@@ -2,3 +2,5 @@
   filename: Functional-design.page.md
 - name: Weergaverichtlijn
   filename: Display-guideline.page.md
+- name: Weergavevoorbeelden
+  filename: Display-examples.page.md
