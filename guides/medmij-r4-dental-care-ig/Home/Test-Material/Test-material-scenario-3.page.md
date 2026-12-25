@@ -279,7 +279,7 @@
 | HealthcareProvider | Orthodontiepraktijk Dijkstra |
 | EffectiveDateTime | 01-01-2024 10:43 |
 | CareType | Tandartsspecialisten dentomaxillaire orthopaedie (code '1300' from code system 'Vektis AGB-medische specialismen') |
-| PeriodicPeriodontalScreeningScoreValue | Pockets groter dan of gelijk aan 6 millimeter = wellicht niet in orde (code 'ppsscore3' from code system 'PeriodicPeriodontalScreeningScore') |
+| PeriodicPeriodontalScreeningScoreValue | Pockets groter dan of gelijk aan 6 millimeter (code 'ppsscore3' from code system 'PeriodicPeriodontalScreeningScore') |
 | Performer | B. Dijkstra, Orthodontist |
 | Comment | Verwezen naar paro; orthodontische behandeling pas na paro-stabilisatie (jan–feb 2024). |
 

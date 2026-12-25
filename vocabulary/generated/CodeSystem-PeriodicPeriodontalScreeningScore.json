@@ -10,15 +10,15 @@
   "concept": [
     {
       "code": "ppsscore1",
-      "display": "Pockets 0-3 millimeter = in orde"
+      "display": "Pockets 0-3 millimeter"
     },
     {
       "code": "ppsscore2",
-      "display": "Pockets 4-5 millimeter = mogelijk in orde"
+      "display": "Pockets 4-5 millimeter"
     },
     {
       "code": "ppsscore3",
-      "display": "Pockets groter dan of gelijk aan 6 millimeter = wellicht niet in orde"
+      "display": "Pockets groter dan of gelijk aan 6 millimeter"
     }
   ],
   "text": {

@@ -193,7 +193,7 @@ Usage: #example
   * tag = $VektisAGB#1300 "Tandartsspecialisten dentomaxillaire orthopaedie"
 * text
   * status = #generated
-  * div = "<div xmlns='http://www.w3.org/1999/xhtml'>Observatie: Periodic Periodontal Screening<br/>Patiënt: Berend van de Stok<br/>Datum/Tijd: 2024-01-01 10:43<br/>Score: Pockets groter of gelijk aan 6 millimeter = wellicht niet in orde<br/>Uitgevoerd door: B. Dijkstra, Orthodontist</div>"
+  * div = "<div xmlns='http://www.w3.org/1999/xhtml'>Observatie: Periodic Periodontal Screening<br/>Patiënt: Berend van de Stok<br/>Datum/Tijd: 2024-01-01 10:43<br/>Score: Pockets groter dan of gelijk aan 6 millimeter<br/>Uitgevoerd door: B. Dijkstra, Orthodontist</div>"
 * identifier
   * system = "https://orthodontiepraktijk-dijkstra.nl/fhir/NamingSystem/resource-business-identifier"
   * value = "04f2e128-5ce8-491f-b518-b6afe4c69447"
@@ -204,7 +204,7 @@ Usage: #example
 * effectiveDateTime = "2024-01-01T10:43:00+01:00"
 * performer = Reference(DentalCare-PractitionerRole-Dijkstra) "B. Dijkstra, Orthodontist"
   * type = "PractitionerRole"
-* valueCodeableConcept = $PeriodicPeriodontalScreeningScoreCodeSystemURL#ppsscore3 "Pockets groter dan of gelijk aan 6 millimeter = wellicht niet in orde"
+* valueCodeableConcept = $PeriodicPeriodontalScreeningScoreCodeSystemURL#ppsscore3 "Pockets groter dan of gelijk aan 6 millimeter"
 * note
   * text = "Verwezen naar paro; orthodontische behandeling pas na paro-stabilisatie (jan–feb 2024)."
 

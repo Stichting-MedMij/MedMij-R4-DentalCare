@@ -381,7 +381,7 @@
 | HealthcareProvider | Mondzorgcentrum Lindenhof |
 | EffectiveDateTime | 20-05-2025 10:05 |
 | CareType | Mondhygiënisten (code '8700' from code system 'Vektis AGB-medische specialismen') |
-| PeriodicPeriodontalScreeningScoreValue | Pockets 0-3 millimeter = in orde (code 'ppsscore1' from code system 'PeriodicPeriodontalScreeningScore') |
+| PeriodicPeriodontalScreeningScoreValue | Pockets 0-3 millimeter (code 'ppsscore1' from code system 'PeriodicPeriodontalScreeningScore') |
 | Performer | S. Vermeer, Mondhygiënist |
 | Comment | Geen parodontale vervolgbehandeling; wel gingivitis bij slechte mondhygiëne |
 
